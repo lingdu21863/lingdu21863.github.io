@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股收盘总结 | 2026年12月11日</title>
+<style>
+:root {
+  --up: #e5484d; --down: #12a150; --flat: #8b8d98;
+  --bg: #f4f5f7; --card: #fff; --line: #e6e8ec;
+  --ink: #16181d; --ink2: #5b5f6b; --ink3: #8b8d98;
+  --accent: #2f6df6;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; padding: 26px 16px 56px; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; }
+header { background: linear-gradient(135deg, #141821 0%, #232a3a 55%, #2b3448 100%); color: #fff; border-radius: 16px; padding: 30px 34px 26px; position: relative; overflow: hidden; }
+header::after { content: ""; position: absolute; right: -70px; top: -90px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(72,141,255,.38), transparent 68%); }
+.tagline { font-size: 12.5px; letter-spacing: .14em; color: #9fb0cc; display: flex; align-items: center; gap: 10px; }
+.tagline .dot { width: 6px; height: 6px; border-radius: 50%; background: #4d8dff; box-shadow: 0 0 0 4px rgba(77,141,255,.18); }
+h1 { font-size: 30px; font-weight: 700; letter-spacing: -.5px; margin: 12px 0 14px; }
+.verdict { display: inline-block; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); padding: 9px 16px; border-radius: 10px; font-size: 14.5px; color: #dfe7f5; }
+.meta { margin-top: 16px; font-size: 12.5px; color: #8fa1bd; display: flex; gap: 18px; flex-wrap: wrap; }
+
+.kpi { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 16px 0; }
+.kpi .cell { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.kpi .lab { font-size: 11.5px; color: var(--ink3); white-space: nowrap; }
+.kpi .val { font-size: 21px; font-weight: 700; letter-spacing: -.4px; margin-top: 5px; font-variant-numeric: tabular-nums; }
+.kpi .sub { font-size: 11.5px; color: var(--ink3); margin-top: 2px; }
+
+section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin-top: 16px; }
+h2 { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 9px; margin-bottom: 6px; flex-wrap: wrap; }
+h2::before { content: ""; width: 3px; height: 15px; border-radius: 2px; background: var(--accent); }
+h2 small { font-weight: 400; font-size: 12px; color: var(--ink3); margin-left: auto; }
+.lead { font-size: 13px; color: var(--ink2); margin: 0 0 14px 12px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th { text-align: right; font-weight: 500; color: var(--ink3); font-size: 11.5px; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th.l, td.l { text-align: left; }
+td { text-align: right; padding: 7px 8px; border-bottom: 1px solid #f2f3f6; }
+tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: #fafbfd; }
+
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--flat); }
+.bold { font-weight: 700; }
+.badge { display: inline-block; font-size: 11.5px; padding: 2px 9px; border-radius: 20px; margin-left: 8px; font-weight: 600; vertical-align: 2px; }
+.b-up { background: rgba(229,72,77,.1); color: var(--up); }
+.b-dn { background: rgba(18,161,80,.1); color: var(--down); }
+.nm a { color: #1d4ed8; text-decoration: none; border-bottom: 1px dashed #b9cdf5; font-weight: 600; }
+.nm a:hover { color: #0b3bb3; border-bottom-color: #0b3bb3; }
+.cd a { color: var(--ink3); text-decoration: none; font-size: 11.5px; font-family: Consolas, monospace; }
+.cd a:hover { color: var(--accent); text-decoration: underline; }
+.ind { color: var(--ink3); font-size: 12px; }
+
+.note { background: #fafbfd; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 12.8px; color: var(--ink2); line-height: 1.75; margin-top: 12px; }
+.note b { color: var(--ink); }
+
+.bar { display: flex; height: 26px; border-radius: 7px; overflow: hidden; margin: 6px 0 10px; font-size: 11.5px; color: #fff; font-weight: 600; }
+.bar div { display: flex; align-items: center; justify-content: center; }
+.bar .u { background: var(--up); } .bar .d { background: var(--down); }
+.legend { display: flex; gap: 18px; font-size: 12.5px; color: var(--ink2); flex-wrap: wrap; }
+.legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
+
+.pts { display: grid; gap: 12px; margin-top: 4px; }
+.pt { display: grid; grid-template-columns: 30px 1fr; gap: 12px; }
+.pt .no { width: 26px; height: 26px; border-radius: 8px; background: #eef3ff; color: #2f6df6; font-size: 12.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.pt h4 { font-size: 14px; font-weight: 600; margin-bottom: 3px; }
+.pt p { font-size: 13.3px; color: var(--ink2); line-height: 1.78; }
+.pt p b { color: var(--ink); }
+
+footer { margin-top: 18px; font-size: 11.5px; color: var(--ink3); line-height: 1.8; text-align: center; padding: 0 10px; }
+
+@media (max-width:900px){ .kpi { grid-template-columns: repeat(3,1fr); } }
+@media (max-width:560px){ body { padding: 12px 8px 40px; } header { padding: 22px 18px; } h1 { font-size: 22px; } .kpi { grid-template-columns: repeat(2,1fr); } section { padding: 16px 12px; } table { font-size: 12px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="tagline"><span class="dot"></span>A股行情日报 · 2026.12.11 · 星期五 · 收盘数据</div>
+  <h1>A股收盘总结</h1>
+  <div class="verdict"><b>低开回升 · 高低切换延续。</b>三大指数集体收跌（沪指-0.65%、深成指-1.03%、创业板指-0.96%），科创50补跌-2.82%（昨日长上影后兑现）。成交放量至1.72万亿（+461亿），但午后跌幅收窄、超2900股上涨。盘面高度分化：大消费持续爆发（西安饮食8天6板）成为唯一赚钱主线，电力板块异动，而半导体/算力硬件/华为概念集体退潮。</div>
+  <div class="meta">
+    <span>沪深两市 · 成交17247亿元</span>
+    <span>点击股票名称 → 东方财富行情页</span>
+    <span>数据来源：财联社 / 证券之星 / 博时市场点评 · 15:00 收市</span>
+  </div>
+</header>
+
+<!-- KPI -->
+<div class="kpi">
+  <div class="cell"><div class="lab">上证指数</div><div class="val down">3629.10</div><div class="sub down">-0.65%</div></div>
+  <div class="cell"><div class="lab">深证成指</div><div class="val down">10684.36</div><div class="sub down">-1.03%</div></div>
+  <div class="cell"><div class="lab">创业板指</div><div class="val down">2316.96</div><div class="sub down">-0.96%</div></div>
+  <div class="cell"><div class="lab">科创50</div><div class="val down">—</div><div class="sub down">-2.82% · 领跌</div></div>
+  <div class="cell"><div class="lab">北证50</div><div class="val down">—</div><div class="sub down">-1.58%</div></div>
+  <div class="cell"><div class="lab">两市成交额</div><div class="val">17247<span style="font-size:13px">亿</span></div><div class="sub up">放量461亿</div></div>
+</div>
+
+<!-- 指数表现 -->
+<section>
+  <h2>指数表现 <small>收盘 / 涨跌幅</small></h2>
+  <table>
+    <thead><tr><th class="l">指数</th><th class="l">代码</th><th>收盘</th><th>涨跌幅</th><th class="l">备注</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>上证指数</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000001.html" target="_blank" rel="noopener">000001</a></td><td>3,629.10</td><td class="down bold">-0.65%</td><td class="ind l">低开高走 · 午后跌幅收窄</td></tr>
+      <tr><td class="l"><b>深证成指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399001.html" target="_blank" rel="noopener">399001</a></td><td>10,684.36</td><td class="down bold">-1.03%</td><td class="ind l">低开高走</td></tr>
+      <tr><td class="l"><b>创业板指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399006.html" target="_blank" rel="noopener">399006</a></td><td>2,316.96</td><td class="down bold">-0.96%</td><td class="ind l">盘中一度跌超3%，探底回升</td></tr>
+      <tr><td class="l"><b>科创50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000688.html" target="_blank" rel="noopener">000688</a></td><td>—</td><td class="down bold">-2.82%</td><td class="ind l">昨日长上影后补跌 · 领跌</td></tr>
+      <tr><td class="l"><b>北证50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/bj899050.html" target="_blank" rel="noopener">899050</a></td><td>—</td><td class="down bold">-1.58%</td><td class="ind l">回落</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>关键走势：</b>早盘科创50/创业板指一度跌超3%（沪指-1.18%），但<b>午后跌幅持续收窄</b>，三大指数从"深跌"回升至"小跌"。这与12/10科创50长上影的警示完全吻合——高位科技股获利盘在今日集中释放。</div>
+</section>
+
+<!-- 市场宽度 -->
+<section>
+  <h2>市场宽度 <small>超2900股上涨 · 跌多涨少但改善</small></h2>
+  <div class="bar">
+    <div class="u" style="width:39%">上涨 ~2900</div>
+    <div class="d" style="width:61%">下跌 ~4100</div>
+  </div>
+  <div class="legend">
+    <span><i style="background:var(--up)"></i>上涨约 2900（39%）</span>
+    <span><i style="background:var(--down)"></i>下跌约 4100（61%）</span>
+    <span style="margin-left:auto">涨停 <b style="color:var(--up)">55-60</b> 只</span>
+  </div>
+  <div class="note">虽然指数收跌，但<b>上涨家数约2900只、较昨日超4600只上涨的普涨有所收敛</b>，不过午后低开回升显示抛压有限。成交放量461亿至1.72万亿，是本周最大单日成交。</div>
+</section>
+
+<!-- 主线一：大消费 -->
+<section>
+  <h2>主线一：大消费持续爆发 <span class="badge b-up">西安饮食8天6板</span><small>唯一赚钱主线</small></h2>
+  <p class="lead">食品饮料、零售、旅游方向领涨，是大盘普跌中的避风港。机构研报指出消费修复逻辑：居民部门去杠杆进入后半程，非耐用品与服务类"小件"消费率先修复。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000721.html" target="_blank" rel="noopener">西安饮食</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000721.html" target="_blank" rel="noopener">000721</a></td><td class="ind l">餐饮/旅游</td><td class="up bold">8天6板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh605179.html" target="_blank" rel="noopener">一鸣食品</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh605179.html" target="_blank" rel="noopener">605179</a></td><td class="ind l">食品</td><td class="up bold">4天3板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002696.html" target="_blank" rel="noopener">百洋股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002696.html" target="_blank" rel="noopener">002696</a></td><td class="ind l">食品/水产</td><td class="up bold">4天3板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600712.html" target="_blank" rel="noopener">南宁百货</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600712.html" target="_blank" rel="noopener">600712</a></td><td class="ind l">零售</td><td class="up bold">4天3板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600467.html" target="_blank" rel="noopener">好当家</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600467.html" target="_blank" rel="noopener">600467</a></td><td class="ind l">水产/食品</td><td class="up bold">4天3板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000978.html" target="_blank" rel="noopener">桂林旅游</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000978.html" target="_blank" rel="noopener">000978</a></td><td class="ind l">景区旅游</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz001219.html" target="_blank" rel="noopener">青岛食品</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz001219.html" target="_blank" rel="noopener">001219</a></td><td class="ind l">食品</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300313.html" target="_blank" rel="noopener">天山生物</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300313.html" target="_blank" rel="noopener">300313</a></td><td class="ind l">畜牧/消费</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz001338.html" target="_blank" rel="noopener">永顺泰</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz001338.html" target="_blank" rel="noopener">001338</a></td><td class="ind l">食品/麦芽</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600682.html" target="_blank" rel="noopener">南京新百</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600682.html" target="_blank" rel="noopener">600682</a></td><td class="ind l">零售/百货</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000759.html" target="_blank" rel="noopener">中百集团</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000759.html" target="_blank" rel="noopener">000759</a></td><td class="ind l">零售/超市</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601086.html" target="_blank" rel="noopener">国芳集团</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601086.html" target="_blank" rel="noopener">601086</a></td><td class="ind l">零售/百货</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600706.html" target="_blank" rel="noopener">曲江文旅</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600706.html" target="_blank" rel="noopener">600706</a></td><td class="ind l">旅游/文旅</td><td class="up bold">涨停</td></tr>
+    </tbody>
+  </table>
+  <div class="note">大消费已连续两日领涨（12/10白酒/旅游 → 12/11食品/零售/旅游全面爆发），<b>西安饮食8天6板是全市场连板高度标杆</b>。小家电、教育、旅游酒店、厨卫电器、零售、造纸等消费方向涨幅居前。</div>
+</section>
+
+<!-- 主线二：电力 -->
+<section>
+  <h2>主线二：电力板块异动 <span class="badge b-up">4股涨停</span></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600719.html" target="_blank" rel="noopener">大连热电</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600719.html" target="_blank" rel="noopener">600719</a></td><td class="ind l">热电</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600149.html" target="_blank" rel="noopener">廊坊发展</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600149.html" target="_blank" rel="noopener">600149</a></td><td class="ind l">电力</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh605011.html" target="_blank" rel="noopener">杭州热电</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh605011.html" target="_blank" rel="noopener">605011</a></td><td class="ind l">热电</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600396.html" target="_blank" rel="noopener">华电辽能</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600396.html" target="_blank" rel="noopener">600396</a></td><td class="ind l">电力</td><td class="up bold">涨停</td></tr>
+    </tbody>
+  </table>
+  <div class="note">电力板块直线拉升，大连热电/廊坊发展率先涨停，随后杭州热电/华电辽能跟涨。<b>属冬季供暖+防御性板块</b>，在科技股退潮时提供避险方向。</div>
+</section>
+
+<!-- 主线三：DeepSeek概念 -->
+<section>
+  <h2>主线三：DeepSeek概念震荡拉升 <span class="badge b-up">浙大网新2连板</span></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600797.html" target="_blank" rel="noopener">浙大网新</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600797.html" target="_blank" rel="noopener">600797</a></td><td class="ind l">DeepSeek/软件</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600126.html" target="_blank" rel="noopener">杭钢股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600126.html" target="_blank" rel="noopener">600126</a></td><td class="ind l">算力租赁/钢铁</td><td class="up bold">涨停（+10.04%）</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000818.html" target="_blank" rel="noopener">航锦科技</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000818.html" target="_blank" rel="noopener">000818</a></td><td class="ind l">化工/算力</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002432.html" target="_blank" rel="noopener">九安医疗</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002432.html" target="_blank" rel="noopener">002432</a></td><td class="ind l">医疗/AI应用</td><td class="up bold">涨停</td></tr>
+    </tbody>
+  </table>
+  <div class="note">在算力硬件/半导体全面退潮的背景下，DeepSeek概念逆势拉升，<b>说明资金从"硬科技"切向"AI应用/软件"</b>。</div>
+</section>
+
+<!-- 调整方向 -->
+<section>
+  <h2>调整方向 <span class="badge b-dn">半导体/算力/华为概念集体退潮</span></h2>
+  <table>
+    <thead><tr><th class="l">方向</th><th class="l">代表板块</th><th class="l">表现</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>半导体/光刻机</b></td><td class="ind l">芯片产业链、电子化学品</td><td class="down">跌幅居前 · 科创50 -2.82%</td></tr>
+      <tr><td class="l"><b>算力硬件</b></td><td class="ind l">GPU、服务器、HBM概念</td><td class="down">回调</td></tr>
+      <tr><td class="l"><b>华为概念</b></td><td class="ind l">华为产业链</td><td class="down bold">集体退潮</td></tr>
+      <tr><td class="l"><b>其他下跌</b></td><td class="ind l">机器人、光伏、贵金属、白酒</td><td class="down">跌幅靠前</td></tr>
+    </tbody>
+  </table>
+  <div class="note">昨日领涨的芯片产业链（臻宝科技20CM/诚邦股份3连板）今日全面退潮，<b>科创50补跌2.82%是高位科技股获利了结的集中兑现</b>。华为概念股集体退潮，GPU/服务器/HBM等算力概念回调。</div>
+</section>
+
+<!-- 后市观察 -->
+<section>
+  <h2>后市观察 <small>高低切换中的风格确认</small></h2>
+  <div class="pts">
+    <div class="pt"><div class="no">1</div><div><h4>科创50补跌的意义</h4><p>从12/10的+6%长上影 → 12/11的-2.82%补跌，<b>高位科技股的调整已在兑现</b>。这验证了昨日"追高半导体需谨慎"的判断。</p></div></div>
+    <div class="pt"><div class="no">2</div><div><h4>大消费是唯一连续主线</h4><p>西安饮食8天6板、一鸣食品/百洋股份/南宁百货/好当家4天3板，<b>消费已连续两日领涨</b>。机构研报的消费修复逻辑（居民去杠杆后半程）正在被市场定价。</p></div></div>
+    <div class="pt"><div class="no">3</div><div><h4>低开回升的韧性</h4><p>早盘创业板指一度跌超3%，但午后跌幅收窄至-0.96%，<b>说明下方有承接</b>。成交放量至1.72万亿，多空博弈激烈。</p></div></div>
+    <div class="pt"><div class="no">4</div><div><h4>风格切换：从硬科技到AI应用</h4><p>半导体/算力硬件退潮，但DeepSeek概念（浙大网新/杭钢股份/航锦科技/九安医疗）逆势拉升，<b>资金从"硬科技"切向"AI应用/软件"</b>。</p></div></div>
+    <div class="pt"><div class="no">5</div><div><h4>关注消费主线能否扛住分化</h4><p>大消费已连续两日领涨，<b>下周一可能面临分化</b>。重点观察西安饮食（8天6板）能否继续打高度，以及旅游/食品的跟风强度。</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <p>数据来源：财联社 / 证券之星 / 博时市场点评 / 粤开市场日报 · 15:00 收市精确数据</p>
+  <p>注：涨停55-60只口径（财联社电报）；上涨约2900只来自中国商报复盘；成交17247亿（博时/粤开口径）。</p>
+  <p style="margin-top:6px;"><b>免责声明：</b>本报告基于公开市场数据整理，仅供学习交流，不构成任何投资建议。</p>
+</footer>
+
+</div>
+</body>
+</html>
