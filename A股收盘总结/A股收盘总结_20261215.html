@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股收盘总结 | 2026年12月15日</title>
+<style>
+:root {
+  --up: #e5484d; --down: #12a150; --flat: #8b8d98;
+  --bg: #f4f5f7; --card: #fff; --line: #e6e8ec;
+  --ink: #16181d; --ink2: #5b5f6b; --ink3: #8b8d98;
+  --accent: #2f6df6;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; padding: 26px 16px 56px; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; }
+header { background: linear-gradient(135deg, #141821 0%, #232a3a 55%, #2b3448 100%); color: #fff; border-radius: 16px; padding: 30px 34px 26px; position: relative; overflow: hidden; }
+header::after { content: ""; position: absolute; right: -70px; top: -90px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(72,141,255,.38), transparent 68%); }
+.tagline { font-size: 12.5px; letter-spacing: .14em; color: #9fb0cc; display: flex; align-items: center; gap: 10px; }
+.tagline .dot { width: 6px; height: 6px; border-radius: 50%; background: #4d8dff; box-shadow: 0 0 0 4px rgba(77,141,255,.18); }
+h1 { font-size: 30px; font-weight: 700; letter-spacing: -.5px; margin: 12px 0 14px; }
+.verdict { display: inline-block; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); padding: 9px 16px; border-radius: 10px; font-size: 14.5px; color: #dfe7f5; }
+.meta { margin-top: 16px; font-size: 12.5px; color: #8fa1bd; display: flex; gap: 18px; flex-wrap: wrap; }
+
+.kpi { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 16px 0; }
+.kpi .cell { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.kpi .lab { font-size: 11.5px; color: var(--ink3); white-space: nowrap; }
+.kpi .val { font-size: 21px; font-weight: 700; letter-spacing: -.4px; margin-top: 5px; font-variant-numeric: tabular-nums; }
+.kpi .sub { font-size: 11.5px; color: var(--ink3); margin-top: 2px; }
+
+section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin-top: 16px; }
+h2 { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 9px; margin-bottom: 6px; flex-wrap: wrap; }
+h2::before { content: ""; width: 3px; height: 15px; border-radius: 2px; background: var(--accent); }
+h2 small { font-weight: 400; font-size: 12px; color: var(--ink3); margin-left: auto; }
+.lead { font-size: 13px; color: var(--ink2); margin: 0 0 14px 12px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th { text-align: right; font-weight: 500; color: var(--ink3); font-size: 11.5px; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th.l, td.l { text-align: left; }
+td { text-align: right; padding: 7px 8px; border-bottom: 1px solid #f2f3f6; }
+tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: #fafbfd; }
+
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--flat); }
+.bold { font-weight: 700; }
+.badge { display: inline-block; font-size: 11.5px; padding: 2px 9px; border-radius: 20px; margin-left: 8px; font-weight: 600; vertical-align: 2px; }
+.b-up { background: rgba(229,72,77,.1); color: var(--up); }
+.b-dn { background: rgba(18,161,80,.1); color: var(--down); }
+.nm a { color: #1d4ed8; text-decoration: none; border-bottom: 1px dashed #b9cdf5; font-weight: 600; }
+.nm a:hover { color: #0b3bb3; border-bottom-color: #0b3bb3; }
+.cd a { color: var(--ink3); text-decoration: none; font-size: 11.5px; font-family: Consolas, monospace; }
+.cd a:hover { color: var(--accent); text-decoration: underline; }
+.ind { color: var(--ink3); font-size: 12px; }
+
+.note { background: #fafbfd; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 12.8px; color: var(--ink2); line-height: 1.75; margin-top: 12px; }
+.note b { color: var(--ink); }
+
+.bar { display: flex; height: 26px; border-radius: 7px; overflow: hidden; margin: 6px 0 10px; font-size: 11.5px; color: #fff; font-weight: 600; }
+.bar div { display: flex; align-items: center; justify-content: center; }
+.bar .u { background: var(--up); } .bar .d { background: var(--down); }
+.legend { display: flex; gap: 18px; font-size: 12.5px; color: var(--ink2); flex-wrap: wrap; }
+.legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
+
+.pts { display: grid; gap: 12px; margin-top: 4px; }
+.pt { display: grid; grid-template-columns: 30px 1fr; gap: 12px; }
+.pt .no { width: 26px; height: 26px; border-radius: 8px; background: #eef3ff; color: #2f6df6; font-size: 12.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.pt h4 { font-size: 14px; font-weight: 600; margin-bottom: 3px; }
+.pt p { font-size: 13.3px; color: var(--ink2); line-height: 1.78; }
+.pt p b { color: var(--ink); }
+
+footer { margin-top: 18px; font-size: 11.5px; color: var(--ink3); line-height: 1.8; text-align: center; padding: 0 10px; }
+
+@media (max-width:900px){ .kpi { grid-template-columns: repeat(3,1fr); } }
+@media (max-width:560px){ body { padding: 12px 8px 40px; } header { padding: 22px 18px; } h1 { font-size: 22px; } .kpi { grid-template-columns: repeat(2,1fr); } section { padding: 16px 12px; } table { font-size: 12px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="tagline"><span class="dot"></span>A股行情日报 · 2026.12.15 · 星期二 · 收盘数据</div>
+  <h1>A股收盘总结</h1>
+  <div class="verdict"><b>探底回升 · 人形机器人与半导体双主线。</b>三大指数低开后探底回升：沪指-0.14%（盘中一度跌超1%）、深成指+0.21%、创业板指+0.28%（盘中一度跌1.45%）、科创50+0.80%（低开高走）。成交缩量至1.35万亿（-1380亿），个股跌多涨少（2146涨/3261跌）。热门板块四大方向：<b>人形机器人</b>（赛力斯发布AIROB催化，华昌达/华阳智能20CM、十余股涨停）、<b>半导体</b>（三星HBM4E提前量产催化，北方华创+7.87%、诚邦股份6天4板）、<b>燃气/电力</b>（严寒天气预报催化，贵州燃气/大连热电3连板）、<b>固态电池</b>（国标启动会催化，尚水智能20CM）。高位股退潮：常山北明/荣联科技/证通电子跌停、华新精科5连板午后炸板。</div>
+  <div class="meta">
+    <span>沪深两市 · 成交13515亿元</span>
+    <span>点击股票名称 → 东方财富行情页</span>
+    <span>数据来源：智通财经 / 财联社 / 21财经雷达 · 15:00 收市</span>
+  </div>
+</header>
+
+<!-- KPI -->
+<div class="kpi">
+  <div class="cell"><div class="lab">上证指数</div><div class="val down">3627.56</div><div class="sub down">-0.14%</div></div>
+  <div class="cell"><div class="lab">深证成指</div><div class="val up">10771.87</div><div class="sub up">+0.21%</div></div>
+  <div class="cell"><div class="lab">创业板指</div><div class="val up">2329.16</div><div class="sub up">+0.28% · 探底回升</div></div>
+  <div class="cell"><div class="lab">科创50</div><div class="val up">1343.80</div><div class="sub up">+0.80% · 低开高走</div></div>
+  <div class="cell"><div class="lab">北证50</div><div class="val up">824.55</div><div class="sub up">+0.48%</div></div>
+  <div class="cell"><div class="lab">两市成交额</div><div class="val">13515<span style="font-size:13px">亿</span></div><div class="sub down">缩量1380亿</div></div>
+</div>
+
+<!-- 指数表现 -->
+<section>
+  <h2>指数表现 <small>收盘 / 涨跌幅</small></h2>
+  <table>
+    <thead><tr><th class="l">指数</th><th class="l">代码</th><th>收盘</th><th>涨跌幅</th><th class="l">备注</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>上证指数</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000001.html" target="_blank" rel="noopener">000001</a></td><td>3,627.56</td><td class="down bold">-0.14%</td><td class="ind l">盘中一度跌超1% · 全天3615-3642</td></tr>
+      <tr><td class="l"><b>深证成指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399001.html" target="_blank" rel="noopener">399001</a></td><td>10,771.87</td><td class="up bold">+0.21%</td><td class="ind l">探底回升翻红</td></tr>
+      <tr><td class="l"><b>创业板指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399006.html" target="_blank" rel="noopener">399006</a></td><td>2,329.16</td><td class="up bold">+0.28%</td><td class="ind l">盘中最低2289（-1.45%）· 午后翻红</td></tr>
+      <tr><td class="l"><b>科创50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000688.html" target="_blank" rel="noopener">000688</a></td><td>1,343.80</td><td class="up bold">+0.80%</td><td class="ind l">低开1.20%后高走 · 半导体带动</td></tr>
+      <tr><td class="l"><b>北证50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/bj899050.html" target="_blank" rel="noopener">899050</a></td><td>824.55</td><td class="up bold">+0.48%</td><td class="ind l">小幅收涨</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>关键走势：</b>三大指数低开后探底回升——创业板指盘中跌1.45%（最低2289），但午后震荡拉升收红+0.28%；科创50低开1.20%后被半导体带动翻红+0.80%。<b>这是连续第三日缩量（1.35万亿）</b>，但指数从"低开"到"翻红"的韧性说明下方有承接。</div>
+</section>
+
+<!-- 市场宽度 -->
+<section>
+  <h2>市场宽度 <small>个股跌多涨少 · 涨停41 / 跌停42</small></h2>
+  <div class="bar">
+    <div class="u" style="width:39%">上涨 2146</div>
+    <div class="d" style="width:61%">下跌 3261</div>
+  </div>
+  <div class="legend">
+    <span><i style="background:var(--up)"></i>上涨 2146（39%）</span>
+    <span><i style="background:var(--down)"></i>下跌 3261（61%）</span>
+    <span>平盘 175</span>
+    <span>涨停 <b style="color:var(--up)">41</b> · 跌停 <b style="color:var(--down)">42</b></span>
+    <span>封板率 60.3%</span>
+  </div>
+  <div class="note">与12/14的3450涨/1614跌相比，<b>今日个股赚钱效应明显转弱</b>（2146涨/3261跌）。涨停41家、跌停42家，<b>涨跌停几乎持平</b>——高位股退潮（常山北明/荣联科技/证通电子/会稽山/一鸣食品跌停）是主要拖累。封板率60.3%，68只触及涨停中27只未能封住。</div>
+</section>
+
+<!-- 主线一：人形机器人 -->
+<section>
+  <h2>主线一：人形机器人爆发 <span class="badge b-up">十余股涨停</span><small>赛力斯AIROB催化</small></h2>
+  <p class="lead">催化：赛力斯12/14发布物理AI品牌AIROB，12/17将发布首款消费级四足机器人；OpenAI发布GPT-6.3 Astra，机器人任务得分提升；高盛预计2027年全球人形机器人出货约20万台。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300278.html" target="_blank" rel="noopener">华昌达</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300278.html" target="_blank" rel="noopener">300278</a></td><td class="ind l">人形机器人/自动化</td><td class="up bold">20CM涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz301502.html" target="_blank" rel="noopener">华阳智能</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz301502.html" target="_blank" rel="noopener">301502</a></td><td class="ind l">机器人执行器</td><td class="up bold">20CM涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601127.html" target="_blank" rel="noopener">赛力斯</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601127.html" target="_blank" rel="noopener">601127</a></td><td class="ind l">整车/AIROB品牌</td><td class="up bold">涨停（午后封板）</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz003021.html" target="_blank" rel="noopener">兆威机电</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz003021.html" target="_blank" rel="noopener">003021</a></td><td class="ind l">机器人/减速器</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603119.html" target="_blank" rel="noopener">浙江荣泰</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603119.html" target="_blank" rel="noopener">603119</a></td><td class="ind l">汽车/机器人</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002031.html" target="_blank" rel="noopener">巨轮智能</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002031.html" target="_blank" rel="noopener">002031</a></td><td class="ind l">轮胎模具/机器人</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000559.html" target="_blank" rel="noopener">万向钱潮</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000559.html" target="_blank" rel="noopener">000559</a></td><td class="ind l">汽车/机器人</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002480.html" target="_blank" rel="noopener">新筑股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002480.html" target="_blank" rel="noopener">002480</a></td><td class="ind l">基建/机器人</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603370.html" target="_blank" rel="noopener">华新精科</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603370.html" target="_blank" rel="noopener">603370</a></td><td class="ind l">机器人/精密零部件</td><td class="down bold">5连板午后炸板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300258.html" target="_blank" rel="noopener">精锻科技</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300258.html" target="_blank" rel="noopener">300258</a></td><td class="ind l">汽车/机器人齿轮</td><td class="up bold">+12.65%</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>人形机器人是当日最强主线</b>——电机板块26只成分股中24只上涨，机器人执行器概念18只中16只上涨。华昌达/华阳智能20CM涨停代表弹性方向，兆威机电/浙江荣泰/巨轮智能/万向钱潮涨停代表核心标的。<b>但华新精科5连板午后炸板是警示信号</b>——高位人气股开始分化。</div>
+</section>
+
+<!-- 主线二：半导体 -->
+<section>
+  <h2>主线二：半导体产业链回暖 <span class="badge b-up">诚邦股份6天4板</span></h2>
+  <p class="lead">催化：三星电子计划明年3月率先量产第七代HBM4E（较原计划提前约3个月），匹配英伟达Vera Rubin Ultra节奏；Omdia预测2026年全球半导体收入1.9万亿美元，存储器突破1万亿；SEMI预计2026年设备销售额1820亿美元（+35.1%）。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002371.html" target="_blank" rel="noopener">北方华创</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002371.html" target="_blank" rel="noopener">002371</a></td><td class="ind l">半导体设备龙头</td><td class="up bold">+7.87%（盘中触及涨停）</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300567.html" target="_blank" rel="noopener">精测电子</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300567.html" target="_blank" rel="noopener">300567</a></td><td class="ind l">半导体检测</td><td class="up bold">+15.18%</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300046.html" target="_blank" rel="noopener">台基股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300046.html" target="_blank" rel="noopener">300046</a></td><td class="ind l">功率半导体</td><td class="up bold">+10.84%</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603316.html" target="_blank" rel="noopener">诚邦股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603316.html" target="_blank" rel="noopener">603316</a></td><td class="ind l">半导体/环保</td><td class="up bold">6天4板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600658.html" target="_blank" rel="noopener">电子城</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600658.html" target="_blank" rel="noopener">600658</a></td><td class="ind l">电子/产业园</td><td class="up bold">4天3板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600877.html" target="_blank" rel="noopener">电科芯片</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600877.html" target="_blank" rel="noopener">600877</a></td><td class="ind l">半导体/电科系</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600171.html" target="_blank" rel="noopener">上海贝岭</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600171.html" target="_blank" rel="noopener">600171</a></td><td class="ind l">模拟芯片</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002077.html" target="_blank" rel="noopener">大港股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002077.html" target="_blank" rel="noopener">002077</a></td><td class="ind l">半导体/存储</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600641.html" target="_blank" rel="noopener">先导基电</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600641.html" target="_blank" rel="noopener">600641</a></td><td class="ind l">半导体设备（原万业企业）</td><td class="up bold">涨停</td></tr>
+    </tbody>
+  </table>
+  <div class="note">半导体板块183只成分股中150只上涨，<b>是连续三日回调后的回暖日</b>。科创50低开1.20%后翻红+0.80%，半导体1.77%的涨幅是主要支撑。北方华创盘中触及涨停（收+7.87%）、精测电子+15.18%代表弹性，诚邦股份6天4板代表连板高度。</div>
+</section>
+
+<!-- 主线三：燃气/电力 -->
+<section>
+  <h2>主线三：燃气/电力涨停潮 <span class="badge b-up">严寒催化</span></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600903.html" target="_blank" rel="noopener">贵州燃气</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600903.html" target="_blank" rel="noopener">600903</a></td><td class="ind l">燃气</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000593.html" target="_blank" rel="noopener">德龙汇能</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000593.html" target="_blank" rel="noopener">000593</a></td><td class="ind l">燃气</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603080.html" target="_blank" rel="noopener">新疆火炬</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603080.html" target="_blank" rel="noopener">603080</a></td><td class="ind l">燃气</td><td class="up bold">+8.58%</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600719.html" target="_blank" rel="noopener">大连热电</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600719.html" target="_blank" rel="noopener">600719</a></td><td class="ind l">热电</td><td class="up bold">3连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600403.html" target="_blank" rel="noopener">大有能源</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600403.html" target="_blank" rel="noopener">600403</a></td><td class="ind l">煤炭/电力</td><td class="up bold">涨停</td></tr>
+    </tbody>
+  </table>
+  <div class="note">催化：中央气象台预报<b>未来10天我国大部气温显著偏低，局地最低气温接近或突破历史同期极值</b>。燃气板块28只成分股中24只上涨（+1.97%）。秦皇岛港煤炭库存创近五年同期最低，电力与煤炭同步活跃。大连热电走出3连板，是电力方向连板高度标杆。</div>
+</section>
+
+<!-- 主线四：固态电池 -->
+<section>
+  <h2>主线四：固态电池概念 <span class="badge b-up">国标启动会催化</span></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz301513.html" target="_blank" rel="noopener">尚水智能</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz301513.html" target="_blank" rel="noopener">301513</a></td><td class="ind l">固态电池设备</td><td class="up bold">20CM涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002058.html" target="_blank" rel="noopener">紫竹高科</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002058.html" target="_blank" rel="noopener">002058</a></td><td class="ind l">固态电池材料</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603200.html" target="_blank" rel="noopener">上海洗霸</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603200.html" target="_blank" rel="noopener">603200</a></td><td class="ind l">固态电池/水处理</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz301662.html" target="_blank" rel="noopener">宏工科技</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz301662.html" target="_blank" rel="noopener">301662</a></td><td class="ind l">固态电池设备</td><td class="up bold">+14.77%</td></tr>
+    </tbody>
+  </table>
+  <div class="note">催化：《固态锂电池和电池组安全技术规范》国家标准启动会12/10召开（宁德时代/比亚迪/国轩高科参会）。固液电池概念涨1.66%，固态电池概念涨1.00%。<b>属政策催化的脉冲行情</b>，持续性取决于国标征求意见稿落地节奏。</div>
+</section>
+
+<!-- 调整方向 -->
+<section>
+  <h2>调整方向 <span class="badge b-dn">高位股退潮 · 涨跌停持平</span></h2>
+  <table>
+    <thead><tr><th class="l">方向</th><th class="l">代表个股</th><th class="l">表现</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>IT服务/华为算力</b></td><td class="ind l">常山北明000158、荣联科技002642、证通电子002197、真视通002771</td><td class="down">全线跌停</td></tr>
+      <tr><td class="l"><b>量子科技/后量子密码</b></td><td class="ind l">三未信安688489（-16%）、吉大正元003029、大唐电信600198、格尔软件603232</td><td class="down">后量子密码概念指数跌10.27%</td></tr>
+      <tr><td class="l"><b>旅游及景区</b></td><td class="ind l">桂林旅游000978（跌停）、大连圣亚600593（-9.44%）、西域旅游300859（-7.84%）、西藏旅游600749（-5.97%）</td><td class="down">板块跌3.03%</td></tr>
+      <tr><td class="l"><b>保险</b></td><td class="ind l">中国太保601601（-5.24%）、中国人保601319、新华保险601336</td><td class="down">板块跌2.82%</td></tr>
+      <tr><td class="l"><b>白酒/食品</b></td><td class="ind l">会稽山601579（跌停）、一鸣食品605179（跌停）、东瑞股份001201（跌停）</td><td class="down">非白酒板块跌1.87%</td></tr>
+      <tr><td class="l"><b>渔业</b></td><td class="ind l">6只成分股全线下跌</td><td class="down">板块跌4.56%</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>高位股全面退潮</b>——昨日还坚挺的常山北明/荣联科技双双跌停，证通电子连续2日跌停。华新精科5连板午后炸板（最终未封住），卡莱特再跌近19%。<b>连板高度从6板降至3板</b>（华新精科炸板后，大连热电3连板成为最高连板）。</div>
+</section>
+
+<!-- 后市观察 -->
+<section>
+  <h2>后市观察 <small>缩量震荡中的方向选择</small></h2>
+  <div class="pts">
+    <div class="pt"><div class="no">1</div><div><h4>人形机器人的持续性</h4><p>赛力斯AIROB（12/17发布四足机器人）+ OpenAI GPT-6.3 + 高盛20万台出货预期，<b>三重催化叠加</b>。但华新精科5连板午后炸板是警示——明日观察兆威机电/浙江荣泰能否走出2板。12/17赛力斯发布会是关键节点。</p></div></div>
+    <div class="pt"><div class="no">2</div><div><h4>半导体回暖的成色</h4><p>连续三日回调后，今日半导体回暖（板块150/183只上涨），<b>科创50低开高走+0.80%</b>。北方华创盘中触及涨停说明有大资金介入。但需观察明日能否延续——若只是HBM4E消息的脉冲，持续性有限。</p></div></div>
+    <div class="pt"><div class="no">3</div><div><h4>高位股退潮的信号</h4><p>常山北明/荣联科技/证通电子/会稽山/一鸣食品集体跌停，<b>连板高度从6板降至3板</b>。这说明高位人气股正在被资金抛弃，转向低位的人形机器人/半导体/燃气/固态电池。<b>高低切换在加速</b>。</p></div></div>
+    <div class="pt"><div class="no">4</div><div><h4>缩量1.35万亿的困局</h4><p>连续第三日缩量（1.71万亿→1.49万亿→1.35万亿），<b>增量资金持续观望</b>。在缩量格局下，热点快速轮动（机器人→半导体→燃气→固态电池），追涨容易被套。<b>等待放量方向确认主线</b>。</p></div></div>
+    <div class="pt"><div class="no">5</div><div><h4>严寒天气的持续性</h4><p>中央气象台预报未来10天气温显著偏低，<b>燃气/电力/煤炭是天气驱动的防御性主线</b>。大连热电3连板是连板高度标杆。若严寒持续，该方向仍有延续性；若气温回升，则脉冲结束。</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <p>数据来源：智通财经 / 财联社 / 21财经雷达 / 粤开市场日报 / 证券时报 · 15:00 收市精确数据</p>
+  <p>注：涨跌家数2146涨/3261跌（智通财经口径）；涨停41家、跌停42家（智通财经），财联社口径40股涨停；成交13515亿（智通财经）。连板高度3板（华新精科5连板炸板后）。</p>
+  <p style="margin-top:6px;"><b>免责声明：</b>本报告基于公开市场数据整理，仅供学习交流，不构成任何投资建议。</p>
+</footer>
+
+</div>
+</body>
+</html>
