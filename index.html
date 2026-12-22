@@ -91,6 +91,7 @@
   .filter-chip:hover { border-color: #0969da; color: #0969da; }
   .filter-chip.active { background: #0969da; color: #fff; border-color: #0969da; }
   .filter-chip .count { font-size: 11px; opacity: 0.75; margin-left: 4px; }
+  .sidebar .filter-bar { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
 
   /* Article card */
   .post-card {
@@ -149,7 +150,6 @@
   }
   .post-card .read-more::after { content: " →"; transition: margin 0.15s; }
   .post-card:hover .read-more::after { margin-left: 4px; }
-  .post-card .date-badge,
   .post-card .excerpt,
   .post-card .card-tags,
   .post-card .read-more { display: none; }
@@ -1051,6 +1051,12 @@
   var calPrev = document.getElementById('cal-prev');
   var calNext = document.getElementById('cal-next');
   var chips = bar.querySelectorAll('.filter-chip');
+
+  var tagWidget = document.createElement('section');
+  tagWidget.className = 'widget';
+  tagWidget.innerHTML = '<h3>标签</h3>';
+  tagWidget.appendChild(bar);
+  document.querySelector('.sidebar').appendChild(tagWidget);
 
   var state = { tag: '全部', date: null }; // date: null | 'YYYY-MM' | 'YYYY-MM-DD'
   var calMonth = null; // 'YYYY-MM' 当前显示的月份
