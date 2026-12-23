@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股收盘总结 | 2026年12月23日</title>
+<style>
+:root {
+  --up: #e5484d; --down: #12a150; --flat: #8b8d98;
+  --bg: #f4f5f7; --card: #fff; --line: #e6e8ec;
+  --ink: #16181d; --ink2: #5b5f6b; --ink3: #8b8d98;
+  --accent: #2f6df6;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; padding: 26px 16px 56px; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; }
+header { background: linear-gradient(135deg, #141821 0%, #232a3a 55%, #2b3448 100%); color: #fff; border-radius: 16px; padding: 30px 34px 26px; position: relative; overflow: hidden; }
+header::after { content: ""; position: absolute; right: -70px; top: -90px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(72,141,255,.38), transparent 68%); }
+.tagline { font-size: 12.5px; letter-spacing: .14em; color: #9fb0cc; display: flex; align-items: center; gap: 10px; }
+.tagline .dot { width: 6px; height: 6px; border-radius: 50%; background: #4d8dff; box-shadow: 0 0 0 4px rgba(77,141,255,.18); }
+h1 { font-size: 30px; font-weight: 700; letter-spacing: -.5px; margin: 12px 0 14px; }
+.verdict { display: inline-block; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); padding: 9px 16px; border-radius: 10px; font-size: 14.5px; color: #dfe7f5; }
+.meta { margin-top: 16px; font-size: 12.5px; color: #8fa1bd; display: flex; gap: 18px; flex-wrap: wrap; }
+
+.kpi { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 16px 0; }
+.kpi .cell { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.kpi .lab { font-size: 11.5px; color: var(--ink3); white-space: nowrap; }
+.kpi .val { font-size: 21px; font-weight: 700; letter-spacing: -.4px; margin-top: 5px; font-variant-numeric: tabular-nums; }
+.kpi .sub { font-size: 11.5px; color: var(--ink3); margin-top: 2px; }
+
+section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin-top: 16px; }
+h2 { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 9px; margin-bottom: 6px; flex-wrap: wrap; }
+h2::before { content: ""; width: 3px; height: 15px; border-radius: 2px; background: var(--accent); }
+h2 small { font-weight: 400; font-size: 12px; color: var(--ink3); margin-left: auto; }
+.lead { font-size: 13px; color: var(--ink2); margin: 0 0 14px 12px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th { text-align: right; font-weight: 500; color: var(--ink3); font-size: 11.5px; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th.l, td.l { text-align: left; }
+td { text-align: right; padding: 7px 8px; border-bottom: 1px solid #f2f3f6; }
+tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: #fafbfd; }
+
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--flat); }
+.bold { font-weight: 700; }
+.badge { display: inline-block; font-size: 11.5px; padding: 2px 9px; border-radius: 20px; margin-left: 8px; font-weight: 600; vertical-align: 2px; }
+.b-up { background: rgba(229,72,77,.1); color: var(--up); }
+.b-dn { background: rgba(18,161,80,.1); color: var(--down); }
+.nm a { color: #1d4ed8; text-decoration: none; border-bottom: 1px dashed #b9cdf5; font-weight: 600; }
+.nm a:hover { color: #0b3bb3; border-bottom-color: #0b3bb3; }
+.cd a { color: var(--ink3); text-decoration: none; font-size: 11.5px; font-family: Consolas, monospace; }
+.cd a:hover { color: var(--accent); text-decoration: underline; }
+.ind { color: var(--ink3); font-size: 12px; }
+
+.note { background: #fafbfd; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 12.8px; color: var(--ink2); line-height: 1.75; margin-top: 12px; }
+.note b { color: var(--ink); }
+
+.bar { display: flex; height: 26px; border-radius: 7px; overflow: hidden; margin: 6px 0 10px; font-size: 11.5px; color: #fff; font-weight: 600; }
+.bar div { display: flex; align-items: center; justify-content: center; }
+.bar .u { background: var(--up); } .bar .d { background: var(--down); }
+.legend { display: flex; gap: 18px; font-size: 12.5px; color: var(--ink2); flex-wrap: wrap; }
+.legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
+
+.pts { display: grid; gap: 12px; margin-top: 4px; }
+.pt { display: grid; grid-template-columns: 30px 1fr; gap: 12px; }
+.pt .no { width: 26px; height: 26px; border-radius: 8px; background: #eef3ff; color: #2f6df6; font-size: 12.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.pt h4 { font-size: 14px; font-weight: 600; margin-bottom: 3px; }
+.pt p { font-size: 13.3px; color: var(--ink2); line-height: 1.78; }
+.pt p b { color: var(--ink); }
+
+footer { margin-top: 18px; font-size: 11.5px; color: var(--ink3); line-height: 1.8; text-align: center; padding: 0 10px; }
+
+@media (max-width:900px){ .kpi { grid-template-columns: repeat(3,1fr); } }
+@media (max-width:560px){ body { padding: 12px 8px 40px; } header { padding: 22px 18px; } h1 { font-size: 22px; } .kpi { grid-template-columns: repeat(2,1fr); } section { padding: 16px 12px; } table { font-size: 12px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="tagline"><span class="dot"></span>A股行情日报 · 2026.12.23 · 星期三 · 收盘数据</div>
+  <h1>A股收盘总结</h1>
+  <div class="verdict"><b>缩量普跌 · 多空打平，连板仅剩5只。</b>三大指数震荡走低：沪指-0.68%报3578.63点，深成指-1.73%报10437.29点，创业板指-2.52%报2227.33点，科创50-2.67%报1246.21点，北证50-2.8%。成交1.31万亿、缩量1230亿，<b>全市场超4800只个股下跌</b>。涨停35只、跌停35只，<b>多空完全打平，连板股总数仅5只</b>，接力意愿极度低迷。<b>算力硬件再度领跌</b>——中际旭创创年内新低（较历史高点回撤超73%，A+H市值跌破4500亿）、光库科技跌超10%；端侧AI国光电器封死跌停。逆势方向：银行/保险/石油天然气/港口海运/煤炭等高股息防御，光刻机光刻胶（东方嘉盛、西陇科学、华亚智能涨停）、食品水产（安记食品2连板、同庆楼、好当家、东方海洋涨停）、机器人低位补涨（粤宏远A 5连板）。</div>
+  <div class="meta">
+    <span>沪深两市 · 成交1.31万亿元</span>
+    <span>点击股票名称 → 东方财富行情页</span>
+    <span>数据来源：21财经雷达 / 财联社 / 中证指数 / 金融界 · 15:00 收市</span>
+  </div>
+</header>
+
+<!-- KPI -->
+<div class="kpi">
+  <div class="cell"><div class="lab">上证指数</div><div class="val down">3578.63</div><div class="sub down">-0.68%</div></div>
+  <div class="cell"><div class="lab">沪深300</div><div class="val down">3929.45</div><div class="sub down">-0.68%</div></div>
+  <div class="cell"><div class="lab">深证成指</div><div class="val down">10437.29</div><div class="sub down">-1.73%</div></div>
+  <div class="cell"><div class="lab">创业板指</div><div class="val down">2227.33</div><div class="sub down">-2.52%</div></div>
+  <div class="cell"><div class="lab">科创50</div><div class="val down">1246.21</div><div class="sub down">-2.67% · 领跌</div></div>
+  <div class="cell"><div class="lab">两市成交额</div><div class="val">1.31<span style="font-size:13px">万亿</span></div><div class="sub down">缩量1230亿</div></div>
+</div>
+
+<!-- 指数表现 -->
+<section>
+  <h2>指数表现 <small>收盘 / 涨跌幅</small></h2>
+  <table>
+    <thead><tr><th class="l">指数</th><th class="l">代码</th><th>收盘</th><th>涨跌幅</th><th class="l">备注</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>上证指数</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000001.html" target="_blank" rel="noopener">000001</a></td><td>3,578.63</td><td class="down bold">-0.68%</td><td class="ind l">全天震荡走低 · 失守3600</td></tr>
+      <tr><td class="l"><b>沪深300</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000300.html" target="_blank" rel="noopener">000300</a></td><td>3,929.45</td><td class="down bold">-0.68%</td><td class="ind l">跌27.10点 · 与沪指同步</td></tr>
+      <tr><td class="l"><b>深证成指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399001.html" target="_blank" rel="noopener">399001</a></td><td>10,437.29</td><td class="down bold">-1.73%</td><td class="ind l">跌近2%</td></tr>
+      <tr><td class="l"><b>创业板指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399006.html" target="_blank" rel="noopener">399006</a></td><td>2,227.33</td><td class="down bold">-2.52%</td><td class="ind l">跌超2% · 算力硬件拖累</td></tr>
+      <tr><td class="l"><b>科创50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000688.html" target="_blank" rel="noopener">000688</a></td><td>1,246.21</td><td class="down bold">-2.67%</td><td class="ind l">领跌 · 半导体权重拖累</td></tr>
+      <tr><td class="l"><b>北证50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/bj899050.html" target="_blank" rel="noopener">899050</a></td><td>—</td><td class="down bold">-2.8%</td><td class="ind l">同步下挫</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>连续第二日大跌，且风格一致：</b>12/22 创业板指-3.40%、科创50-3.73%，12/23 再跌2.52%/2.67%——<b>双创两日累计跌超6%</b>。而沪指、沪深300两个交易日跌幅均在0.6%-0.7%，<b>权重蓝筹（银行/保险/石油/煤炭）明显抗跌</b>，是典型的高位科技向低估值红利转移。</div>
+</section>
+
+<!-- 市场宽度 -->
+<section>
+  <h2>市场宽度 <small>超4800只下跌 · 涨停跌停双35只</small></h2>
+  <div class="bar">
+    <div class="u" style="width:11%">上涨约 550</div>
+    <div class="d" style="width:89%">下跌超 4800</div>
+  </div>
+  <div class="legend">
+    <span><i style="background:var(--up)"></i>上涨约 550（11%，按全市场约5400只估算）</span>
+    <span><i style="background:var(--down)"></i>下跌超 4800（89%）</span>
+    <span style="margin-left:auto">涨停 <b style="color:var(--up)">35</b> · 跌停 <b style="color:var(--down)">35</b></span>
+  </div>
+  <div class="note"><b>涨停35只、跌停35只完全打平，连板股总数仅5只</b>——这是近期最差的接力环境。亏钱效应较12/22进一步扩散（12/22为1081涨/4404跌）。<b>跌停与涨停1:1说明高位股兑现与超跌反弹同时发生</b>，市场处于无主线、纯博弈状态。</div>
+</section>
+
+<!-- 主线一：光刻机/光刻胶 -->
+<section>
+  <h2>主线一：光刻机/光刻胶逆势涨停 <span class="badge b-up">三股封板</span><small>半导体唯一活口</small></h2>
+  <p class="lead">在通信设备、电子元器件、半导体板块整体重挫的背景下，光刻机/光刻胶成为半导体产业链中唯一逆势封板的分支，属自主可控逻辑的局部抱团。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002889.html" target="_blank" rel="noopener">东方嘉盛</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002889.html" target="_blank" rel="noopener">002889</a></td><td class="ind l">光刻机/供应链服务</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002584.html" target="_blank" rel="noopener">西陇科学</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002584.html" target="_blank" rel="noopener">002584</a></td><td class="ind l">光刻胶/化学试剂</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz003043.html" target="_blank" rel="noopener">华亚智能</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz003043.html" target="_blank" rel="noopener">003043</a></td><td class="ind l">半导体设备/精密结构件</td><td class="up bold">涨停（封单0.96亿）</td></tr>
+    </tbody>
+  </table>
+  <div class="note">半导体板块整体下跌，但<b>光刻机/光刻胶分支逆势封板</b>，说明资金在半导体内部做极致收缩，只保留"卡脖子"弹性最强的一小段。华亚智能封单9609万元，是当日封单较大的涨停之一。</div>
+</section>
+
+<!-- 主线二：食品/水产防御 -->
+<section>
+  <h2>主线二：食品水产防御 + "玄学"炒作 <span class="badge b-up">安记食品2连板</span></h2>
+  <p class="lead">逻辑：食品消费防御属性凸显；同时弱势盘面下"羊字辈""美好寓意"等玄学炒作逆势活跃，成为为数不多的情绪出口。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603696.html" target="_blank" rel="noopener">安记食品</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603696.html" target="_blank" rel="noopener">603696</a></td><td class="ind l">调味发酵品</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh605108.html" target="_blank" rel="noopener">同庆楼</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh605108.html" target="_blank" rel="noopener">605108</a></td><td class="ind l">餐饮</td><td class="up bold">涨停（"美好寓意"）</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600467.html" target="_blank" rel="noopener">好当家</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600467.html" target="_blank" rel="noopener">600467</a></td><td class="ind l">水产养殖</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002086.html" target="_blank" rel="noopener">东方海洋</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002086.html" target="_blank" rel="noopener">002086</a></td><td class="ind l">水产/海洋食品</td><td class="up bold">缩量涨停（"羊字辈"）</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002696.html" target="_blank" rel="noopener">百洋股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002696.html" target="_blank" rel="noopener">002696</a></td><td class="ind l">水产饲料/加工</td><td class="up bold">4天2板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603122.html" target="_blank" rel="noopener">合富中国</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603122.html" target="_blank" rel="noopener">603122</a></td><td class="ind l">医疗流通</td><td class="up bold">涨停（"美好寓意"）</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>水产是当日最强的细分方向</b>——好当家、东方海洋双涨停，百洋股份4天2板，属食品防御+水产品涨价预期的组合。<b>玄学炒作（"羊字辈""美好寓意"）</b>在无主线环境下成为资金出口，同庆楼、合富中国、东方海洋均属此列——这类行情持续性通常很差，需警惕次日高开低走。</div>
+</section>
+
+<!-- 主线三：机器人低位补涨 -->
+<section>
+  <h2>主线三：机器人低位补涨 <span class="badge b-up">粤宏远A 5连板</span></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000573.html" target="_blank" rel="noopener">粤宏远A</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000573.html" target="_blank" rel="noopener">000573</a></td><td class="ind l">机器人/房地产</td><td class="up bold">5连板 · 全市场最高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002101.html" target="_blank" rel="noopener">广东鸿图</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002101.html" target="_blank" rel="noopener">002101</a></td><td class="ind l">一体化压铸/机器人</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000795.html" target="_blank" rel="noopener">英洛华</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000795.html" target="_blank" rel="noopener">000795</a></td><td class="ind l">稀土永磁/机器人</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002519.html" target="_blank" rel="noopener">银河电子</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002519.html" target="_blank" rel="noopener">002519</a></td><td class="ind l">机器人/军工电子</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz001278.html" target="_blank" rel="noopener">一彬科技</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz001278.html" target="_blank" rel="noopener">001278</a></td><td class="ind l">汽车零部件/芯片</td><td class="up bold">涨停</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>粤宏远A 5连板成为全市场连板高度标杆</b>，但板块内部分化严重：广东鸿图、英洛华晋级2连板（低位补涨），而锋龙股份跌停、五洲新春/巨轮智能同步走弱——<b>高位兑现压力持续释放，资金只做低位不做高位</b>。</div>
+</section>
+
+<!-- 主线四：连板梯队 -->
+<section>
+  <h2>主线四：连板梯队全景 <small>连板股总数仅5只</small></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603578.html" target="_blank" rel="noopener">三星新材</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603578.html" target="_blank" rel="noopener">603578</a></td><td class="ind l">冷链设备/玻璃</td><td class="up bold">5天4板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002017.html" target="_blank" rel="noopener">东信和平</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002017.html" target="_blank" rel="noopener">002017</a></td><td class="ind l">量子科技/数字安全</td><td class="up bold">4天2板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300056.html" target="_blank" rel="noopener">中创环保</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300056.html" target="_blank" rel="noopener">300056</a></td><td class="ind l">环保/锂电材料</td><td class="up bold">4天2板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002104.html" target="_blank" rel="noopener">恒宝股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002104.html" target="_blank" rel="noopener">002104</a></td><td class="ind l">量子科技/智能卡</td><td class="up bold">3天2板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603221.html" target="_blank" rel="noopener">爱丽家居</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603221.html" target="_blank" rel="noopener">603221</a></td><td class="ind l">家居用品</td><td class="up bold">3天2板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002969.html" target="_blank" rel="noopener">嘉美包装</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002969.html" target="_blank" rel="noopener">002969</a></td><td class="ind l">包装印刷</td><td class="up bold">首板 · 封单4.96亿（最大）</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>量子科技震荡回升</b>：东信和平4天2板、恒宝股份3天2板，是12/21网络安全—后量子密码行情的余温。<b>嘉美包装封单4.96亿元居首</b>，属消息驱动（京东注资追觅相关）一字板，此类个股次日需看公告细节与换手承接，不宜追高。</div>
+</section>
+
+<!-- 调整方向 -->
+<section>
+  <h2>调整方向 <span class="badge b-dn">算力硬件/端侧AI继续崩塌</span></h2>
+  <table>
+    <thead><tr><th class="l">方向</th><th class="l">代表个股</th><th class="l">表现</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>CPO/算力硬件</b></td><td class="ind l">中际旭创300308（创年内新低，较历史高点回撤超73%，A+H市值跌破4500亿）、光库科技300620（跌超10%）、剑桥科技603083、新易盛300502</td><td class="down">领跌两市</td></tr>
+      <tr><td class="l"><b>端侧AI</b></td><td class="ind l">国光电器002045 <b>封死跌停</b>、统联精密、共达电声下挫</td><td class="down">延续调整</td></tr>
+      <tr><td class="l"><b>高位人气股</b></td><td class="ind l">电科芯片600877 2连跌停；二六三002467、吉大正元003029 反核失败收跌超8%；荣联科技002642 跟随</td><td class="down">兑现无承接</td></tr>
+      <tr><td class="l"><b>板块层面</b></td><td class="ind l">通信设备、教育重挫；电子元器件、半导体、互联网、房地产、零售下跌；CPO、光通信、光芯片、物理AI、6G概念重挫</td><td class="down">普跌</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>中际旭创是本轮科技调整的标志性标的</b>——股价创年内新低，较历史高点回撤超73%，A+H总市值跌破4500亿。<b>算力硬件两日连续领跌</b>（12/22集体重挫、12/23再度大跌），说明不是单日情绪，而是趋势性资金撤离。二六三、吉大正元撬板反核失败，进一步确认短线生态恶化。</div>
+</section>
+
+<!-- 逆势抗跌 -->
+<section>
+  <h2>逆势抗跌：高股息红利 <span class="badge b-up">银行/保险/石油/港口/煤炭</span></h2>
+  <div class="note" style="margin-top:0">当日仅有的红盘方向全部集中在<b>低估值高股息</b>：石油天然气、港口、银行、海运、保险、煤炭。<b>这与12/22的银行护盘形成连续</b>——资金在科技筹码出清期间持续向红利底仓迁移。银行受金融债利率下行缓解息差压力支撑，石油天然气、煤炭受益于能源价格与冬季需求，港口海运受运价与外贸数据带动。<b>这类方向的特征是涨幅温和但抗跌性强</b>，适合作为调整期的底仓配置。</div>
+</section>
+
+<!-- 后市观察 -->
+<section>
+  <h2>后市观察 <small>缩量普跌后的方向选择</small></h2>
+  <div class="pts">
+    <div class="pt"><div class="no">1</div><div><h4>双创两日跌超6%，出清到哪一步</h4><p>创业板指12/22 -3.40%、12/23 -2.52%，科创50两日累计跌超6.3%。<b>但成交是缩量的（1.31万亿，缩1230亿）</b>——缩量下跌说明抛压在衰减，不是恐慌性出逃。<b>明日若继续缩量下跌，则接近短期底部；若放量下跌，则需警惕二次探底。</b></p></div></div>
+    <div class="pt"><div class="no">2</div><div><h4>连板仅5只：短线生态的冰点</h4><p>涨停35只、跌停35只打平，连板股总数仅5只，<b>是近期最差的接力环境</b>。国光电器、电科芯片2连跌停，二六三/吉大正元反核失败。<b>这种冰点状态通常意味着短期情绪已到极值</b>，但修复需要出现新的连板标杆——粤宏远A 5连板是唯一观察对象。</p></div></div>
+    <div class="pt"><div class="no">3</div><div><h4>中际旭创创新低的信号意义</h4><p>中际旭创创年内新低、较历史高点回撤超73%、A+H市值跌破4500亿——<b>这是算力硬件从"最强主线"到"最弱板块"的完整轮回</b>。CPO方向筹码已彻底重构，短期难有系统性反弹，需等待新的产业催化（如1.6T放量、海外资本开支上修）。</p></div></div>
+    <div class="pt"><div class="no">4</div><div><h4>红利防御的持续性</h4><p>银行/保险/石油/港口/煤炭是连续第二日逆势抗跌。<b>银行受金融债利率下行支撑，能源受冬季需求与价格支撑</b>，逻辑相对扎实。若科技继续调整，红利仍是资金唯一去处；若科技反弹，则红利会小幅回吐。</p></div></div>
+    <div class="pt"><div class="no">5</div><div><h4>玄学炒作的陷阱</h4><p>"羊字辈"（东方海洋）、"美好寓意"（同庆楼、合富中国）在无主线时活跃，<b>但这类炒作没有任何基本面支撑，通常1-2日即结束</b>。水产（好当家/东方海洋/百洋股份）相对更有逻辑（涨价+防御），可作为食品方向的观察点。</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <p>数据来源：21财经雷达 / 财联社 / 中证指数有限公司 / 东方财富 / 金融界 / 证券之星 / 每日经济新闻 · 15:00 收市精确数据</p>
+  <p>注：指数口径采用21财经雷达（沪指-0.68%报3578.63点、深成指-1.73%报10437.29点、创业板指-2.52%报2227.33点、科创50-2.67%报1246.21点）；沪深300采用中证指数官网（3929.45点，-27.10点，-0.68%）；成交1.31万亿、缩量1230亿（财联社）；涨停35只、跌停35只（每日经济新闻/金融界，不含ST口径另有差异）；上涨家数约550只为按全市场约5400只、下跌超4800只推算的近似值。</p>
+  <p style="margin-top:6px;"><b>免责声明：</b>本报告基于公开市场数据整理，仅供学习交流，不构成任何投资建议。</p>
+</footer>
+
+</div>
+</body>
+</html>
