@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股收盘总结 | 2026年12月29日</title>
+<style>
+:root {
+  --up: #e5484d; --down: #12a150; --flat: #8b8d98;
+  --bg: #f4f5f7; --card: #fff; --line: #e6e8ec;
+  --ink: #16181d; --ink2: #5b5f6b; --ink3: #8b8d98;
+  --accent: #2f6df6;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; padding: 26px 16px 56px; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; }
+header { background: linear-gradient(135deg, #141821 0%, #232a3a 55%, #2b3448 100%); color: #fff; border-radius: 16px; padding: 30px 34px 26px; position: relative; overflow: hidden; }
+header::after { content: ""; position: absolute; right: -70px; top: -90px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(72,141,255,.38), transparent 68%); }
+.tagline { font-size: 12.5px; letter-spacing: .14em; color: #9fb0cc; display: flex; align-items: center; gap: 10px; }
+.tagline .dot { width: 6px; height: 6px; border-radius: 50%; background: #4d8dff; box-shadow: 0 0 0 4px rgba(77,141,255,.18); }
+h1 { font-size: 30px; font-weight: 700; letter-spacing: -.5px; margin: 12px 0 14px; }
+.verdict { display: inline-block; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); padding: 9px 16px; border-radius: 10px; font-size: 14.5px; color: #dfe7f5; }
+.meta { margin-top: 16px; font-size: 12.5px; color: #8fa1bd; display: flex; gap: 18px; flex-wrap: wrap; }
+.kpi { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 16px 0; }
+.kpi .cell { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.kpi .lab { font-size: 11.5px; color: var(--ink3); white-space: nowrap; }
+.kpi .val { font-size: 21px; font-weight: 700; letter-spacing: -.4px; margin-top: 5px; font-variant-numeric: tabular-nums; }
+.kpi .sub { font-size: 11.5px; color: var(--ink3); margin-top: 2px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin-top: 16px; }
+h2 { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 9px; margin-bottom: 6px; flex-wrap: wrap; }
+h2::before { content: ""; width: 3px; height: 15px; border-radius: 2px; background: var(--accent); }
+h2 small { font-weight: 400; font-size: 12px; color: var(--ink3); margin-left: auto; }
+.lead { font-size: 13px; color: var(--ink2); margin: 0 0 14px 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th { text-align: right; font-weight: 500; color: var(--ink3); font-size: 11.5px; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th.l, td.l { text-align: left; }
+td { text-align: right; padding: 7px 8px; border-bottom: 1px solid #f2f3f6; }
+tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: #fafbfd; }
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--flat); }
+.bold { font-weight: 700; }
+.badge { display: inline-block; font-size: 11.5px; padding: 2px 9px; border-radius: 20px; margin-left: 8px; font-weight: 600; vertical-align: 2px; }
+.b-up { background: rgba(229,72,77,.1); color: var(--up); }
+.b-dn { background: rgba(18,161,80,.1); color: var(--down); }
+.nm a { color: #1d4ed8; text-decoration: none; border-bottom: 1px dashed #b9cdf5; font-weight: 600; }
+.nm a:hover { color: #0b3bb3; border-bottom-color: #0b3bb3; }
+.cd a { color: var(--ink3); text-decoration: none; font-size: 11.5px; font-family: Consolas, monospace; }
+.cd a:hover { color: var(--accent); text-decoration: underline; }
+.ind { color: var(--ink3); font-size: 12px; }
+.note { background: #fafbfd; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 12.8px; color: var(--ink2); line-height: 1.75; margin-top: 12px; }
+.note b { color: var(--ink); }
+.bar { display: flex; height: 26px; border-radius: 7px; overflow: hidden; margin: 6px 0 10px; font-size: 11.5px; color: #fff; font-weight: 600; }
+.bar div { display: flex; align-items: center; justify-content: center; }
+.bar .u { background: var(--up); } .bar .d { background: var(--down); }
+.legend { display: flex; gap: 18px; font-size: 12.5px; color: var(--ink2); flex-wrap: wrap; }
+.legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
+.pts { display: grid; gap: 12px; margin-top: 4px; }
+.pt { display: grid; grid-template-columns: 30px 1fr; gap: 12px; }
+.pt .no { width: 26px; height: 26px; border-radius: 8px; background: #eef3ff; color: #2f6df6; font-size: 12.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.pt h4 { font-size: 14px; font-weight: 600; margin-bottom: 3px; }
+.pt p { font-size: 13.3px; color: var(--ink2); line-height: 1.78; }
+.pt p b { color: var(--ink); }
+footer { margin-top: 18px; font-size: 11.5px; color: var(--ink3); line-height: 1.8; text-align: center; padding: 0 10px; }
+@media (max-width:900px){ .kpi { grid-template-columns: repeat(3,1fr); } }
+@media (max-width:560px){ body { padding: 12px 8px 40px; } header { padding: 22px 18px; } h1 { font-size: 22px; } .kpi { grid-template-columns: repeat(2,1fr); } section { padding: 16px 12px; } table { font-size: 12px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="tagline"><span class="dot"></span>A股行情日报 · 2026.12.29 · 星期二 · 收盘数据</div>
+  <h1>A股收盘总结</h1>
+  <div class="verdict"><b>网络安全爆发 · 超3400股上涨，天融信10天6板。</b>三大指数集体收涨但双创冲高回落：沪指+0.25%报3562.50点，沪深300+0.31%报3912.01点，深成指+0.42%报10317.81点，创业板指+0.23%报2199.48点，科创50+0.38%报1216.62点，北证50+0.11%报770.11点。成交1.16万亿元、放量299亿元，<b>全市场超3400只个股上涨</b>，涨停69只、跌停26-30只。<b>网络安全成为日内绝对领涨主线</b>——天融信10天6板（4连板）封单3.48亿居首，启明星辰3天2板，奇安信、中新赛克、中国长城、海能达等多股涨停，并带动信创产业链扩散；旅游酒店（西安饮食、峨眉山A、曲江文旅涨停）、机器人/工业母机（秦川机床4天3板、日发精机2连板）、可控核聚变（兰石重装2连板）同步活跃；电池产业链走弱。</div>
+  <div class="meta">
+    <span>沪深两市 · 成交1.16万亿元</span>
+    <span>点击股票名称 → 东方财富行情页</span>
+    <span>数据来源：财联社 / 21财经雷达 / 证券时报 / 金融界 · 15:00 收市</span>
+  </div>
+</header>
+
+<div class="kpi">
+  <div class="cell"><div class="lab">上证指数</div><div class="val up">3562.50</div><div class="sub up">+0.25%</div></div>
+  <div class="cell"><div class="lab">沪深300</div><div class="val up">3912.01</div><div class="sub up">+0.31%</div></div>
+  <div class="cell"><div class="lab">深证成指</div><div class="val up">10317.81</div><div class="sub up">+0.42%</div></div>
+  <div class="cell"><div class="lab">创业板指</div><div class="val up">2199.48</div><div class="sub up">+0.23% · 冲高回落</div></div>
+  <div class="cell"><div class="lab">科创50</div><div class="val up">1216.62</div><div class="sub up">+0.38%</div></div>
+  <div class="cell"><div class="lab">两市成交额</div><div class="val">1.16<span style="font-size:13px">万亿</span></div><div class="sub up">放量299亿</div></div>
+</div>
+
+<section>
+  <h2>指数表现 <small>收盘 / 涨跌幅</small></h2>
+  <table>
+    <thead><tr><th class="l">指数</th><th class="l">代码</th><th>收盘</th><th>涨跌幅</th><th class="l">备注</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>上证指数</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000001.html" target="_blank" rel="noopener">000001</a></td><td>3,562.50</td><td class="up bold">+0.25%</td><td class="ind l">全天窄幅震荡收涨</td></tr>
+      <tr><td class="l"><b>沪深300</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000300.html" target="_blank" rel="noopener">000300</a></td><td>3,912.01</td><td class="up bold">+0.31%</td><td class="ind l">权重稳中有升</td></tr>
+      <tr><td class="l"><b>深证成指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399001.html" target="_blank" rel="noopener">399001</a></td><td>10,317.81</td><td class="up bold">+0.42%</td><td class="ind l">冲高回落 · 涨42.93点</td></tr>
+      <tr><td class="l"><b>创业板指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399006.html" target="_blank" rel="noopener">399006</a></td><td>2,199.48</td><td class="up bold">+0.23%</td><td class="ind l">冲高回落 · 盘中最高2229.39</td></tr>
+      <tr><td class="l"><b>科创50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000688.html" target="_blank" rel="noopener">000688</a></td><td>1,216.62</td><td class="up bold">+0.38%</td><td class="ind l">冲高回落 · 涨4.55点</td></tr>
+      <tr><td class="l"><b>北证50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/bj899050.html" target="_blank" rel="noopener">899050</a></td><td>770.11</td><td class="up bold">+0.11%</td><td class="ind l">小幅收红</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>三大指数全线收红、个股普涨，但双创均冲高回落。</b>成交1.16万亿元、放量299亿元，连续第二日低于1.2万亿元。据Wind梳理，除红利指数外，13个主流股指多数出现上穿5日线的动作，上证50收于5日线上，短线企稳信号有所增多。</div>
+</section>
+
+<section>
+  <h2>市场宽度 <small>3472涨 / 1954跌 · 涨停69只 / 跌停26-30只</small></h2>
+  <div class="bar">
+    <div class="u" style="width:62.3%">上涨 3472</div>
+    <div class="d" style="width:37.7%">下跌 1954</div>
+  </div>
+  <div class="legend">
+    <span><i style="background:var(--up)"></i>上涨 3472（62.27%）</span>
+    <span><i style="background:var(--down)"></i>下跌 1954 · 平盘 150</span>
+    <span style="margin-left:auto">涨停 <b style="color:var(--up)">69</b> · 跌停 <b style="color:var(--down)">26-30</b></span>
+  </div>
+  <div class="note">上涨3472只、下跌1954只、平盘150只，涨停69只、跌停30只为证券时报·数据宝口径；东方财富/金融界口径为69只涨停、26只跌停；财联社口径（不含ST股、退市股）为60股涨停、连板股7只、三连板及以上1只、晋级率16.67%。全市场赚钱效应较前一日明显抬升。</div>
+</section>
+
+<section>
+  <h2>主线一：网络安全集体爆发 <span class="badge b-up">多股20CM涨停</span><small>绝对领涨主线</small></h2>
+  <p class="lead">催化：①财联社从多家网络安全公司获悉，近期金融及政企客户安全应急请求远超以往，部分企业紧急追加网络安全预算，支出重心从"被动合规"转向"保障资金安全与业务连续性"；②公安部刑侦局提示银企直联遭AI攻击风险；③有消息称大型银行计划提高2027年网络安全预算并升级加密系统。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002212.html" target="_blank" rel="noopener">天融信</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002212.html" target="_blank" rel="noopener">002212</a></td><td class="ind l">AI安全/智算云</td><td class="up bold">10天6板（4连板）· 封单3.48亿</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002439.html" target="_blank" rel="noopener">启明星辰</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002439.html" target="_blank" rel="noopener">002439</a></td><td class="ind l">网络安全/数据安全</td><td class="up bold">3天2板 · 封单2.51亿</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002912.html" target="_blank" rel="noopener">中新赛克</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002912.html" target="_blank" rel="noopener">002912</a></td><td class="ind l">网络安全/数据采集</td><td class="up bold">涨停 · 封单1.98亿</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002583.html" target="_blank" rel="noopener">海能达</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002583.html" target="_blank" rel="noopener">002583</a></td><td class="ind l">通信安全/专网通信</td><td class="up bold">涨停 · 封单1.94亿（反包）</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000066.html" target="_blank" rel="noopener">中国长城</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000066.html" target="_blank" rel="noopener">000066</a></td><td class="ind l">信创/自主可控</td><td class="up bold">涨停 · 封单1.68亿</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh688561.html" target="_blank" rel="noopener">奇安信-U</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh688561.html" target="_blank" rel="noopener">688561</a></td><td class="ind l">网络安全</td><td class="up bold">20CM涨停 · 封单4834万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300996.html" target="_blank" rel="noopener">普联软件</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300996.html" target="_blank" rel="noopener">300996</a></td><td class="ind l">软件/网络安全</td><td class="up bold">20CM涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh688060.html" target="_blank" rel="noopener">云涌科技</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh688060.html" target="_blank" rel="noopener">688060</a></td><td class="ind l">工业信息安全</td><td class="up bold">20CM涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh688244.html" target="_blank" rel="noopener">永信至诚</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh688244.html" target="_blank" rel="noopener">688244</a></td><td class="ind l">网络安全/靶场</td><td class="up bold">20CM涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh688651.html" target="_blank" rel="noopener">盛邦安全</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh688651.html" target="_blank" rel="noopener">688651</a></td><td class="ind l">网络安全/资产测绘</td><td class="up bold">20CM涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002819.html" target="_blank" rel="noopener">东方中科</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002819.html" target="_blank" rel="noopener">002819</a></td><td class="ind l">网络安全/测试服务</td><td class="up bold">涨停 · 封单4681万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz003029.html" target="_blank" rel="noopener">吉大正元</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz003029.html" target="_blank" rel="noopener">003029</a></td><td class="ind l">密码安全/量子安全</td><td class="up bold">涨停 · 封单6084万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603496.html" target="_blank" rel="noopener">恒为科技</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603496.html" target="_blank" rel="noopener">603496</a></td><td class="ind l">网络安全/算力</td><td class="up bold">涨停 · 封单5590万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601360.html" target="_blank" rel="noopener">三六零</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601360.html" target="_blank" rel="noopener">601360</a></td><td class="ind l">网络安全/AI</td><td class="up bold">趋势上行</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002268.html" target="_blank" rel="noopener">电科网安</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002268.html" target="_blank" rel="noopener">002268</a></td><td class="ind l">网络安全/密码</td><td class="up bold">趋势上行</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>形成"龙头打高度+权重稳趋势+后排补涨"的完整上涨结构。</b>天融信10天6板成为情绪核心，启明星辰3天2板，普联软件、云涌科技、永信至诚、奇安信、盛邦安全等多只个股20CM涨停；三六零、深信服、电科网安等大市值权重同步趋势上行，并向外扩散带动信创产业链走强。</div>
+</section>
+
+<section>
+  <h2>主线二：旅游酒店走强 <span class="badge b-up">元旦跨年催化</span></h2>
+  <p class="lead">催化：截至目前，元旦假期（1月1日—3日）国内航线机票预订量超208万张，"元旦""跨年"相关搜索量周环比增超3倍，"小众跨年"搜索量环比增长3.3倍，跨年出行高峰预计出现在12月31日。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000721.html" target="_blank" rel="noopener">西安饮食</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000721.html" target="_blank" rel="noopener">000721</a></td><td class="ind l">餐饮/西安旅游</td><td class="up bold">涨停 · 封单9619万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000888.html" target="_blank" rel="noopener">峨眉山A</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000888.html" target="_blank" rel="noopener">000888</a></td><td class="ind l">旅游景区</td><td class="up bold">涨停 · 封单8112万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600706.html" target="_blank" rel="noopener">曲江文旅</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600706.html" target="_blank" rel="noopener">600706</a></td><td class="ind l">旅游景区</td><td class="up bold">涨停 · 封单2952万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh605108.html" target="_blank" rel="noopener">同庆楼</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh605108.html" target="_blank" rel="noopener">605108</a></td><td class="ind l">餐饮</td><td class="up bold">涨幅居前</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh605179.html" target="_blank" rel="noopener">一鸣食品</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh605179.html" target="_blank" rel="noopener">605179</a></td><td class="ind l">食品/乳品</td><td class="up bold">涨停 · 封单7637万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601579.html" target="_blank" rel="noopener">会稽山</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601579.html" target="_blank" rel="noopener">601579</a></td><td class="ind l">黄酒/消费</td><td class="up bold">涨停 · 封单5632万</td></tr>
+    </tbody>
+  </table>
+  <div class="note">酒店餐饮、旅游及景区板块涨幅居前，君亭酒店、全聚德等涨幅居前。消费修复题材获资金局部布局，属于元旦假期前的季节性催化。</div>
+</section>
+
+<section>
+  <h2>主线三：机器人/工业母机轮动活跃 <span class="badge b-up">秦川机床4天3板</span></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000837.html" target="_blank" rel="noopener">秦川机床</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000837.html" target="_blank" rel="noopener">000837</a></td><td class="ind l">工业母机/机器人</td><td class="up bold">4天3板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002520.html" target="_blank" rel="noopener">日发精机</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002520.html" target="_blank" rel="noopener">002520</a></td><td class="ind l">工业母机/数控机床</td><td class="up bold">2连板 · 封单6435万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603926.html" target="_blank" rel="noopener">铁流股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603926.html" target="_blank" rel="noopener">603926</a></td><td class="ind l">汽车零部件/机器人</td><td class="up bold">11天5板（4天2板）</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002708.html" target="_blank" rel="noopener">光洋股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002708.html" target="_blank" rel="noopener">002708</a></td><td class="ind l">机器人/汽车零部件</td><td class="up bold">4天2板 · 封单9395万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh605288.html" target="_blank" rel="noopener">凯迪股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh605288.html" target="_blank" rel="noopener">605288</a></td><td class="ind l">机器人/线性驱动</td><td class="up bold">4天2板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603270.html" target="_blank" rel="noopener">金帝股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603270.html" target="_blank" rel="noopener">603270</a></td><td class="ind l">机器人/精密零部件</td><td class="up bold">4天2板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz003033.html" target="_blank" rel="noopener">征和工业</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz003033.html" target="_blank" rel="noopener">003033</a></td><td class="ind l">机器人/链传动</td><td class="up bold">4天2板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002048.html" target="_blank" rel="noopener">宁波华翔</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002048.html" target="_blank" rel="noopener">002048</a></td><td class="ind l">机器人/汽车零部件</td><td class="up bold">涨停 · 封单4492万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002553.html" target="_blank" rel="noopener">南方精工</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002553.html" target="_blank" rel="noopener">002553</a></td><td class="ind l">机器人/轴承</td><td class="up bold">涨停 · 封单5496万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603370.html" target="_blank" rel="noopener">华新精科</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603370.html" target="_blank" rel="noopener">603370</a></td><td class="ind l">机器人/电机</td><td class="up bold">反包涨停</td></tr>
+    </tbody>
+  </table>
+  <div class="note">机器人概念与工业母机、汽车零部件产业链联动走强，资金在板块内部高低切换特征明显：秦川机床4天3板领涨，日发精机晋级2连板，铁流股份、光洋股份、凯迪股份、金帝股份、征和工业均录得4天2板，华新精科前日跌停后今日反包涨停。</div>
+</section>
+
+<section>
+  <h2>主线四：可控核聚变与前期人气股反核 <span class="badge b-up">天普股份地天板</span></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603169.html" target="_blank" rel="noopener">兰石重装</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603169.html" target="_blank" rel="noopener">603169</a></td><td class="ind l">可控核聚变/专用设备</td><td class="up bold">2连板 · 封单5023万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002735.html" target="_blank" rel="noopener">王子新材</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002735.html" target="_blank" rel="noopener">002735</a></td><td class="ind l">可控核聚变/包装</td><td class="up bold">涨停 · 封单2831万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh605255.html" target="_blank" rel="noopener">天普股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh605255.html" target="_blank" rel="noopener">605255</a></td><td class="ind l">汽车零部件</td><td class="up bold">地天板（此前6连跌停）</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002197.html" target="_blank" rel="noopener">证通电子</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002197.html" target="_blank" rel="noopener">002197</a></td><td class="ind l">网络安全/IDC</td><td class="up bold">反包涨停 · 封单3575万</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000573.html" target="_blank" rel="noopener">粤宏远A</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000573.html" target="_blank" rel="noopener">000573</a></td><td class="ind l">机器人/房地产</td><td class="up bold">大涨超8% · 创阶段新高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002086.html" target="_blank" rel="noopener">东方海洋</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002086.html" target="_blank" rel="noopener">002086</a></td><td class="ind l">水产/海洋食品</td><td class="up bold">上涨超6% · 盘中一度地天板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002242.html" target="_blank" rel="noopener">九阳股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002242.html" target="_blank" rel="noopener">002242</a></td><td class="ind l">小家电/前期人气股</td><td class="up bold">开启反核行情</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002642.html" target="_blank" rel="noopener">荣联科技</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002642.html" target="_blank" rel="noopener">002642</a></td><td class="ind l">IT服务/前期人气股</td><td class="up bold">开启反核行情</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002368.html" target="_blank" rel="noopener">太极股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002368.html" target="_blank" rel="noopener">002368</a></td><td class="ind l">信创/网络安全</td><td class="up bold">开启反核行情</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz003016.html" target="_blank" rel="noopener">欣贺股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz003016.html" target="_blank" rel="noopener">003016</a></td><td class="ind l">服装家纺</td><td class="up bold">2连板 · 封单2.43亿</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300779.html" target="_blank" rel="noopener">惠城环保</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300779.html" target="_blank" rel="noopener">300779</a></td><td class="ind l">环保</td><td class="up bold">涨停 · 封单2.19亿</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>前期走弱标的迎来资金回流修复：</b>此前6连跌停的天普股份上演"地天板"，证通电子、华新精科、海能达反包涨停，粤宏远A大涨超8%创阶段新高，显示短线风险偏好有所回升。封单金额榜上，天融信3.48亿、启明星辰2.51亿、欣贺股份2.43亿居前。</div>
+</section>
+
+<section>
+  <h2>调整方向 <span class="badge b-dn">电池产业链走弱</span></h2>
+  <table>
+    <thead><tr><th class="l">方向</th><th class="l">代表个股</th><th class="l">表现</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>电池产业链</b></td><td class="ind l">雄韬股份002733、野马电池605378、蔚蓝锂芯002245、丰元股份等下挫</td><td class="down">板块走弱</td></tr>
+      <tr><td class="l"><b>行业资金</b></td><td class="ind l">电力设备行业主力资金净流出20.75亿元，居全行业首位</td><td class="down">资金流出</td></tr>
+      <tr><td class="l"><b>其他弱势板块</b></td><td class="ind l">航空机场、光伏设备、玻璃玻纤</td><td class="down">跌幅居前</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>算力硬件权重企稳回暖：</b>中际旭创300308、天孚通信300394、源杰科技688498等核心标的涨幅均超3%，成长赛道核心资产止跌企稳，对后续市场情绪修复具备重要锚定意义。</div>
+</section>
+
+<section>
+  <h2>后市观察 <small>网络安全领涨，修复能否延续</small></h2>
+  <div class="pts">
+    <div class="pt"><div class="no">1</div><div><h4>成交连续两日低于1.2万亿</h4><p>1.16万亿元、放量299亿元，较前一日有所回升但仍在低位。<b>反弹缺少持续放量配合，资金追高意愿谨慎</b>，后续需跟踪成交额能否继续放大。</p></div></div>
+    <div class="pt"><div class="no">2</div><div><h4>网络安全是主线还是轮动</h4><p>天融信10天6板、启明星辰3天2板，多股20CM涨停，并带动信创产业链。<b>产业逻辑正从主题炒作向需求兑现过渡</b>，但存量博弈下板块内部难持续普涨，后续大概率个股分歧轮动。</p></div></div>
+    <div class="pt"><div class="no">3</div><div><h4>连板高度与晋级率</h4><p>连板股仅7只，三连板及以上仅1只，晋级率16.67%。<b>天融信能否继续打高度是短线情绪的风向标</b>，若高位股分歧，题材热度可能回落。</p></div></div>
+    <div class="pt"><div class="no">4</div><div><h4>算力硬件权重止跌的意义</h4><p>中际旭创、天孚通信、源杰科技涨幅均超3%，成长核心资产企稳。<b>若算力硬件能持续修复，有利于指数层面止跌企稳</b>；若再次回落，则指数反弹空间有限。</p></div></div>
+    <div class="pt"><div class="no">5</div><div><h4>前期人气股反核的持续性</h4><p>天普股份地天板、证通电子/华新精科/海能达反包涨停，短线风险偏好回升。<b>但反核行情需要次日正向承接确认</b>，否则可能只是超跌反弹一日游。</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <p>数据来源：财联社 / 21财经雷达 / 证券时报·数据宝 / 金融界 / 每日经济新闻 / 中证指数 / 北京证券交易所 · 15:00 收市数据</p>
+  <p>口径说明：指数采用21财经雷达与财闻数据（上证+0.25%报3562.50点、沪深300+0.31%报3912.01点、深成指+0.42%报10317.81点、创业板指+0.23%报2199.48点、科创50+0.38%报1216.62点、北证50+0.11%报770.11点）；成交1.16万亿元、放量299亿元为财联社口径（财闻三市口径11715亿元、放量305亿元）；上涨3472只/下跌1954只/平盘150只、涨停69只/跌停30只为证券时报·数据宝口径；东方财富/金融界口径为69只涨停、26只跌停；财联社口径（不含ST股、退市股）为60股涨停、连板股7只、晋级率16.67%。</p>
+  <p style="margin-top:6px;"><b>免责声明：</b>本报告基于公开市场数据整理，仅供学习交流，不构成任何投资建议。</p>
+</footer>
+
+</div>
+</body>
+</html>
