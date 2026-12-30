@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股收盘总结 | 2026年12月30日</title>
+<style>
+:root {
+  --up: #e5484d; --down: #12a150; --flat: #8b8d98;
+  --bg: #f4f5f7; --card: #fff; --line: #e6e8ec;
+  --ink: #16181d; --ink2: #5b5f6b; --ink3: #8b8d98;
+  --accent: #2f6df6;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; padding: 26px 16px 56px; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin: 0 auto; }
+header { background: linear-gradient(135deg, #141821 0%, #232a3a 55%, #2b3448 100%); color: #fff; border-radius: 16px; padding: 30px 34px 26px; position: relative; overflow: hidden; }
+header::after { content: ""; position: absolute; right: -70px; top: -90px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(72,141,255,.38), transparent 68%); }
+.tagline { font-size: 12.5px; letter-spacing: .14em; color: #9fb0cc; display: flex; align-items: center; gap: 10px; }
+.tagline .dot { width: 6px; height: 6px; border-radius: 50%; background: #4d8dff; box-shadow: 0 0 0 4px rgba(77,141,255,.18); }
+h1 { font-size: 30px; font-weight: 700; letter-spacing: -.5px; margin: 12px 0 14px; }
+.verdict { display: inline-block; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); padding: 9px 16px; border-radius: 10px; font-size: 14.5px; color: #dfe7f5; }
+.meta { margin-top: 16px; font-size: 12.5px; color: #8fa1bd; display: flex; gap: 18px; flex-wrap: wrap; }
+.kpi { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 16px 0; }
+.kpi .cell { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.kpi .lab { font-size: 11.5px; color: var(--ink3); white-space: nowrap; }
+.kpi .val { font-size: 21px; font-weight: 700; letter-spacing: -.4px; margin-top: 5px; font-variant-numeric: tabular-nums; }
+.kpi .sub { font-size: 11.5px; color: var(--ink3); margin-top: 2px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin-top: 16px; }
+h2 { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 9px; margin-bottom: 6px; flex-wrap: wrap; }
+h2::before { content: ""; width: 3px; height: 15px; border-radius: 2px; background: var(--accent); }
+h2 small { font-weight: 400; font-size: 12px; color: var(--ink3); margin-left: auto; }
+.lead { font-size: 13px; color: var(--ink2); margin: 0 0 14px 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th { text-align: right; font-weight: 500; color: var(--ink3); font-size: 11.5px; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th.l, td.l { text-align: left; }
+td { text-align: right; padding: 7px 8px; border-bottom: 1px solid #f2f3f6; }
+tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: #fafbfd; }
+.up { color: var(--up); } .down { color: var(--down); } .flat { color: var(--flat); }
+.bold { font-weight: 700; }
+.badge { display: inline-block; font-size: 11.5px; padding: 2px 9px; border-radius: 20px; margin-left: 8px; font-weight: 600; vertical-align: 2px; }
+.b-up { background: rgba(229,72,77,.1); color: var(--up); }
+.b-dn { background: rgba(18,161,80,.1); color: var(--down); }
+.nm a { color: #1d4ed8; text-decoration: none; border-bottom: 1px dashed #b9cdf5; font-weight: 600; }
+.nm a:hover { color: #0b3bb3; border-bottom-color: #0b3bb3; }
+.cd a { color: var(--ink3); text-decoration: none; font-size: 11.5px; font-family: Consolas, monospace; }
+.cd a:hover { color: var(--accent); text-decoration: underline; }
+.ind { color: var(--ink3); font-size: 12px; }
+.note { background: #fafbfd; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 12.8px; color: var(--ink2); line-height: 1.75; margin-top: 12px; }
+.note b { color: var(--ink); }
+.bar { display: flex; height: 26px; border-radius: 7px; overflow: hidden; margin: 6px 0 10px; font-size: 11.5px; color: #fff; font-weight: 600; }
+.bar div { display: flex; align-items: center; justify-content: center; }
+.bar .u { background: var(--up); } .bar .d { background: var(--down); }
+.legend { display: flex; gap: 18px; font-size: 12.5px; color: var(--ink2); flex-wrap: wrap; }
+.legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
+.pts { display: grid; gap: 12px; margin-top: 4px; }
+.pt { display: grid; grid-template-columns: 30px 1fr; gap: 12px; }
+.pt .no { width: 26px; height: 26px; border-radius: 8px; background: #eef3ff; color: #2f6df6; font-size: 12.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.pt h4 { font-size: 14px; font-weight: 600; margin-bottom: 3px; }
+.pt p { font-size: 13.3px; color: var(--ink2); line-height: 1.78; }
+.pt p b { color: var(--ink); }
+footer { margin-top: 18px; font-size: 11.5px; color: var(--ink3); line-height: 1.8; text-align: center; padding: 0 10px; }
+@media (max-width:900px){ .kpi { grid-template-columns: repeat(3,1fr); } }
+@media (max-width:560px){ body { padding: 12px 8px 40px; } header { padding: 22px 18px; } h1 { font-size: 22px; } .kpi { grid-template-columns: repeat(2,1fr); } section { padding: 16px 12px; } table { font-size: 12px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="tagline"><span class="dot"></span>A股行情日报 · 2026.12.30 · 星期三 · 收盘数据</div>
+  <h1>A股收盘总结</h1>
+  <div class="verdict"><b>红利中字头领涨 · 沪指涨0.59%，超4100股下跌。</b>三大指数涨跌不一：沪指+0.59%报3583.57点，沪深300+0.98%报3950.52点，深成指+0.06%报10324.18点，<b>创业板指-0.19%报2195.34点</b>（冲高回落），科创50+0.11%报1217.96点，<b>北证50-1.47%报758.79点</b>。成交1.25万亿元、放量856-860亿元；<b>1365涨 / 4131跌</b>，涨停49只、跌停63只。红利股成绝对避风港——中国外运涨超5%，交通银行、青岛港、瀚蓝环境、长沙银行、成都银行、华新建材齐创历史新高；中字头受国资委稳市表态催化，中铝国际、中国海诚、中成股份等涨停；固态电池盘中异动，鼎胜新材、丰元股份、龙蟠科技、海科新源（20CM）涨停；网络安全启明星辰、榕基软件4天3板。人形机器人集体下挫，鹿山新材跌停。</div>
+  <div class="meta">
+    <span>沪深两市 · 成交1.25万亿元</span>
+    <span>点击股票名称 → 东方财富行情页</span>
+    <span>数据来源：财联社 / 界面新闻 / 新浪财经 / 汇通财经 / 中证指数 · 15:00 收市</span>
+  </div>
+</header>
+
+<div class="kpi">
+  <div class="cell"><div class="lab">上证指数</div><div class="val up">3583.57</div><div class="sub up">+0.59%</div></div>
+  <div class="cell"><div class="lab">沪深300</div><div class="val up">3950.52</div><div class="sub up">+0.98%</div></div>
+  <div class="cell"><div class="lab">深证成指</div><div class="val up">10324.18</div><div class="sub up">+0.06%</div></div>
+  <div class="cell"><div class="lab">创业板指</div><div class="val down">2195.34</div><div class="sub down">-0.19% · 冲高回落</div></div>
+  <div class="cell"><div class="lab">科创50</div><div class="val up">1217.96</div><div class="sub up">+0.11%</div></div>
+  <div class="cell"><div class="lab">两市成交额</div><div class="val">1.25<span style="font-size:13px">万亿</span></div><div class="sub up">放量856-860亿</div></div>
+</div>
+
+<section>
+  <h2>指数表现 <small>收盘 / 涨跌幅</small></h2>
+  <table>
+    <thead><tr><th class="l">指数</th><th class="l">代码</th><th>收盘</th><th>涨跌幅</th><th class="l">备注</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>上证指数</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000001.html" target="_blank" rel="noopener">000001</a></td><td>3,583.57</td><td class="up bold">+0.59%</td><td class="ind l">午后走高 · 上证50涨1.38%</td></tr>
+      <tr><td class="l"><b>沪深300</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000300.html" target="_blank" rel="noopener">000300</a></td><td>3,950.52</td><td class="up bold">+0.98%</td><td class="ind l">权重红利领涨 · 接近收复3950</td></tr>
+      <tr><td class="l"><b>深证成指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399001.html" target="_blank" rel="noopener">399001</a></td><td>10,324.18</td><td class="up bold">+0.06%</td><td class="ind l">微涨 · 早盘一度跌0.83%</td></tr>
+      <tr><td class="l"><b>创业板指</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sz399006.html" target="_blank" rel="noopener">399006</a></td><td>2,195.34</td><td class="down bold">-0.19%</td><td class="ind l">冲高回落 · 早盘一度跌1.01%</td></tr>
+      <tr><td class="l"><b>科创50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/sh000688.html" target="_blank" rel="noopener">000688</a></td><td>1,217.96</td><td class="up bold">+0.11%</td><td class="ind l">微幅收红</td></tr>
+      <tr><td class="l"><b>北证50</b></td><td class="cd l"><a href="https://quote.eastmoney.com/bj899050.html" target="_blank" rel="noopener">899050</a></td><td>758.79</td><td class="down bold">-1.47%</td><td class="ind l">主要宽基中跌幅最大</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>指数分化显著：</b>上证50涨1.38%、沪深300涨0.98%，而创业板指跌0.19%、北证50跌1.47%。早盘一度普跌（午间超4600股下跌），午后红利权重拉升带动沪指翻红走高。<b>典型"指数红、个股绿"的红利风格日</b>。</div>
+</section>
+
+<section>
+  <h2>市场宽度 <small>1365涨 / 4131跌 · 涨停49只 / 跌停63只</small></h2>
+  <div class="bar">
+    <div class="u" style="width:24.8%">上涨 1365</div>
+    <div class="d" style="width:75.2%">下跌 4131</div>
+  </div>
+  <div class="legend">
+    <span><i style="background:var(--up)"></i>上涨 1365（24.8%）</span>
+    <span><i style="background:var(--down)"></i>下跌 4131（75.2%）</span>
+    <span style="margin-left:auto">涨停 <b style="color:var(--up)">49</b> · 跌停 <b style="color:var(--down)">63</b></span>
+  </div>
+  <div class="note">上涨1365只、下跌4131只，涨停49只、跌停63只为界面新闻口径；财联社口径为"全市场超4100只个股下跌"。跌停数仍多于涨停数，但较前几日明显收窄，市场呈现"红利权重稳指数、中小盘继续出清"的结构。</div>
+</section>
+
+<section>
+  <h2>主线一：红利股成绝对避风港 <span class="badge b-up">多股创历史新高</span><small>银行/港口/公用事业</small></h2>
+  <p class="lead">年底最后两个交易日，资金进一步向低估值、高股息、现金流稳健的红利资产集中。中国外运涨超5%，交通银行、青岛港、瀚蓝环境、长沙银行、成都银行、华新建材均创历史新高。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601598.html" target="_blank" rel="noopener">中国外运</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601598.html" target="_blank" rel="noopener">601598</a></td><td class="ind l">航运物流/红利</td><td class="up bold">涨超5% · 创历史新高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601328.html" target="_blank" rel="noopener">交通银行</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601328.html" target="_blank" rel="noopener">601328</a></td><td class="ind l">国有大行</td><td class="up bold">+3.24% · 创历史新高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601298.html" target="_blank" rel="noopener">青岛港</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601298.html" target="_blank" rel="noopener">601298</a></td><td class="ind l">港口航运</td><td class="up bold">+2.51% · 创历史新高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600323.html" target="_blank" rel="noopener">瀚蓝环境</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600323.html" target="_blank" rel="noopener">600323</a></td><td class="ind l">公用事业/环保</td><td class="up bold">+1.67% · 创历史新高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601577.html" target="_blank" rel="noopener">长沙银行</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601577.html" target="_blank" rel="noopener">601577</a></td><td class="ind l">城商行</td><td class="up bold">创历史新高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600801.html" target="_blank" rel="noopener">华新建材</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600801.html" target="_blank" rel="noopener">600801</a></td><td class="ind l">建材</td><td class="up bold">创历史新高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601083.html" target="_blank" rel="noopener">锦江航运</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601083.html" target="_blank" rel="noopener">601083</a></td><td class="ind l">航运</td><td class="up bold">刷新阶段高点</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000088.html" target="_blank" rel="noopener">盐田港</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000088.html" target="_blank" rel="noopener">000088</a></td><td class="ind l">港口航运</td><td class="up bold">刷新阶段高点</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601225.html" target="_blank" rel="noopener">陕西煤业</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601225.html" target="_blank" rel="noopener">601225</a></td><td class="ind l">煤炭/高股息</td><td class="up bold">创历史新高</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601998.html" target="_blank" rel="noopener">中信银行</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601998.html" target="_blank" rel="noopener">601998</a></td><td class="ind l">银行</td><td class="up bold">创历史新高</td></tr>
+    </tbody>
+  </table>
+  <div class="note">银行板块午后继续引领红利资产，招商银行、交通银行、中信银行、陕西煤业等齐创新高；浦发银行、沪农商行、盐田港等刷新阶段高点。<b>红利指数是当前唯一稳定运行在5日线上方的风格</b>，也是年底资金的主要避风港。</div>
+</section>
+
+<section>
+  <h2>主线二：中字头集体爆发 <span class="badge b-up">国资委稳市表态</span></h2>
+  <p class="lead">催化：12月29日国务院国资委就健全中央企业常态化稳市机制答记者问，提出加大回购增持力度，将股票回购注销作为市值管理的重要工具和长期性、基础性投资者回报安排。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601068.html" target="_blank" rel="noopener">中铝国际</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601068.html" target="_blank" rel="noopener">601068</a></td><td class="ind l">有色工程/中字头</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002116.html" target="_blank" rel="noopener">中国海诚</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002116.html" target="_blank" rel="noopener">002116</a></td><td class="ind l">工程咨询/中字头</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000151.html" target="_blank" rel="noopener">中成股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000151.html" target="_blank" rel="noopener">000151</a></td><td class="ind l">成套设备/中字头</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000717.html" target="_blank" rel="noopener">中南股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000717.html" target="_blank" rel="noopener">000717</a></td><td class="ind l">钢铁/中字头</td><td class="up bold">触及涨停后回落</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh601598.html" target="_blank" rel="noopener">中国外运</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh601598.html" target="_blank" rel="noopener">601598</a></td><td class="ind l">航运物流/中字头</td><td class="up bold">涨超5%</td></tr>
+    </tbody>
+  </table>
+  <div class="note">中铁装配、中纺标涨超10%，中国一重、中远海能、中科信息、中粮科工、中国交建等跟涨。中字头与红利股形成合力，成为午后指数翻红的主要推手。</div>
+</section>
+
+<section>
+  <h2>主线三：固态电池盘中异动 <span class="badge b-up">海科新源20CM</span></h2>
+  <p class="lead">电池板块持续活跃，海科新源20CM涨停，宁德时代大涨超4%、市值重回万亿元上方，为创业板唯一市值超万亿公司。</p>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz301292.html" target="_blank" rel="noopener">海科新源</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz301292.html" target="_blank" rel="noopener">301292</a></td><td class="ind l">电解液溶剂/固态电池</td><td class="up bold">20CM涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603876.html" target="_blank" rel="noopener">鼎胜新材</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603876.html" target="_blank" rel="noopener">603876</a></td><td class="ind l">锂电铝箔</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603906.html" target="_blank" rel="noopener">龙蟠科技</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603906.html" target="_blank" rel="noopener">603906</a></td><td class="ind l">磷酸铁锂/固态电池</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300340.html" target="_blank" rel="noopener">科恒股份</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300340.html" target="_blank" rel="noopener">300340</a></td><td class="ind l">锂电材料</td><td class="up bold">涨超10%</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603026.html" target="_blank" rel="noopener">石大胜华</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603026.html" target="_blank" rel="noopener">603026</a></td><td class="ind l">电解液/锂电材料</td><td class="up bold">涨停</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600241.html" target="_blank" rel="noopener">时代万恒</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600241.html" target="_blank" rel="noopener">600241</a></td><td class="ind l">电池</td><td class="up bold">涨停</td></tr>
+    </tbody>
+  </table>
+  <div class="note">丰元股份、恩捷股份同步涨停，电池产业链成为当日除红利外资金最集中的方向。财联社盯盘数据显示，主力资金净流入锂电池、钠电池、固态电池等板块。</div>
+</section>
+
+<section>
+  <h2>主线四：网络安全连板延续 <span class="badge b-up">启明星辰/榕基软件4天3板</span></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002439.html" target="_blank" rel="noopener">启明星辰</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002439.html" target="_blank" rel="noopener">002439</a></td><td class="ind l">网络安全/数据安全</td><td class="up bold">4天3板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002474.html" target="_blank" rel="noopener">榕基软件</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002474.html" target="_blank" rel="noopener">002474</a></td><td class="ind l">数据要素/IT服务</td><td class="up bold">4天3板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz002912.html" target="_blank" rel="noopener">中新赛克</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz002912.html" target="_blank" rel="noopener">002912</a></td><td class="ind l">网络安全/数据采集</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz003029.html" target="_blank" rel="noopener">吉大正元</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz003029.html" target="_blank" rel="noopener">003029</a></td><td class="ind l">密码安全/量子安全</td><td class="up bold">2连板</td></tr>
+    </tbody>
+  </table>
+  <div class="note">网络安全在红利风格日仍保持连板梯队，但前排核心已从昨日天融信切换到启明星辰、榕基软件，板块内部高低切换。</div>
+</section>
+
+<section>
+  <h2>连板梯队与其他涨停 <small>天地源/兰石重装3连板</small></h2>
+  <table>
+    <thead><tr><th class="l">股票</th><th class="l">代码</th><th>方向</th><th>表现</th></tr></thead>
+    <tbody>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600665.html" target="_blank" rel="noopener">天地源</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600665.html" target="_blank" rel="noopener">600665</a></td><td class="ind l">房地产/剥离地产业务</td><td class="up bold">3连板 · 封单1.68亿</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh603169.html" target="_blank" rel="noopener">兰石重装</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh603169.html" target="_blank" rel="noopener">603169</a></td><td class="ind l">可控核聚变/专用设备</td><td class="up bold">3连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000402.html" target="_blank" rel="noopener">金融街</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000402.html" target="_blank" rel="noopener">000402</a></td><td class="ind l">房地产</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz000590.html" target="_blank" rel="noopener">古汉医药</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz000590.html" target="_blank" rel="noopener">000590</a></td><td class="ind l">医药</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sz300779.html" target="_blank" rel="noopener">惠城环保</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sz300779.html" target="_blank" rel="noopener">300779</a></td><td class="ind l">环保</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600444.html" target="_blank" rel="noopener">国机通用</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600444.html" target="_blank" rel="noopener">600444</a></td><td class="ind l">机械设备/央企</td><td class="up bold">2连板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh605366.html" target="_blank" rel="noopener">宏柏新材</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh605366.html" target="_blank" rel="noopener">605366</a></td><td class="ind l">硅基新材料</td><td class="up bold">首板 · 封单1.16亿</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600654.html" target="_blank" rel="noopener">中安科</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600654.html" target="_blank" rel="noopener">600654</a></td><td class="ind l">安防/智慧城市</td><td class="up bold">首板</td></tr>
+      <tr><td class="nm l"><a href="https://quote.eastmoney.com/sh600519.html" target="_blank" rel="noopener">贵州茅台</a></td><td class="cd l"><a href="https://quote.eastmoney.com/sh600519.html" target="_blank" rel="noopener">600519</a></td><td class="ind l">白酒</td><td class="up bold">涨超1% · 盘中创26个月新高</td></tr>
+    </tbody>
+  </table>
+  <div class="note">首板还包括广田集团、万和电气、亚泰集团、电科数字、汇金通、勘设股份等。连板高度3板（天地源、兰石重装），市场高度仍偏低。白酒板块午后活跃，贵州茅台涨超1%、盘中创26个月新高。</div>
+</section>
+
+<section>
+  <h2>调整方向 <span class="badge b-dn">人形机器人集体下挫</span></h2>
+  <table>
+    <thead><tr><th class="l">方向</th><th class="l">代表个股</th><th class="l">表现</th></tr></thead>
+    <tbody>
+      <tr><td class="l"><b>人形机器人</b></td><td class="ind l">鹿山新材603051 <b>跌停</b>；巨轮智能002031 盘中触及跌停；方正电机、昊志机电、力星股份等回落</td><td class="down">集体下挫</td></tr>
+      <tr><td class="l"><b>其他弱势板块</b></td><td class="ind l">电机、减速器、军工电子、消费电子、无人零售、生态园林、成飞、通用设备、机械设备</td><td class="down">跌幅居前</td></tr>
+      <tr><td class="l"><b>科技成长</b></td><td class="ind l">物理AI全天低迷，光通信、CRO明显承压；主力资金净流出电子、芯片产业链、华为产业链</td><td class="down">资金流出</td></tr>
+    </tbody>
+  </table>
+  <div class="note">在前一日机器人涨停潮后，12/30人形机器人概念集体下挫，说明题材持续性仍弱。<b>资金从科技成长切向红利、中字头与电池</b>，是典型的跨年风格切换。</div>
+</section>
+
+<section>
+  <h2>后市观察 <small>跨年红利风格能否延续</small></h2>
+  <div class="pts">
+    <div class="pt"><div class="no">1</div><div><h4>红利与中字头是跨年主线还是短期避险</h4><p>中国外运、交通银行、青岛港、瀚蓝环境、长沙银行、华新建材齐创历史新高，叠加国资委稳市表态。<b>若年初资金延续低风险偏好，红利仍有配置需求</b>；但短期涨幅已大，需留意年初获利回吐。</p></div></div>
+    <div class="pt"><div class="no">2</div><div><h4>指数红、个股绿的背离何时收敛</h4><p>沪指涨0.59%但超4100股下跌，涨跌比约1:3。<b>这种结构说明增量资金集中在权重红利，中小盘仍在出清</b>；若红利回落而成长未能接力，指数可能补跌。</p></div></div>
+    <div class="pt"><div class="no">3</div><div><h4>固态电池能否成为新主线</h4><p>海科新源20CM涨停，鼎胜新材、龙蟠科技、石大胜华涨停，宁德时代涨超4%重回万亿市值，主力资金净流入锂电池、钠电池、固态电池。<b>需观察次日能否继续放量扩散</b>。</p></div></div>
+    <div class="pt"><div class="no">4</div><div><h4>连板高度仅3板</h4><p>天地源、兰石重装3连板，市场高度仍低，涨停49只、跌停63只。<b>短线情绪尚未真正修复</b>，跨年节点资金更偏向权重而非题材接力。</p></div></div>
+    <div class="pt"><div class="no">5</div><div><h4>成交放量至1.25万亿的含义</h4><p>成交较前一日放量856-860亿元，但主要流向红利权重。<b>放量若集中在权重，说明是风格切换而非全面增量</b>；需观察年初成交能否维持并扩散到成长。</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <p>数据来源：财联社 / 界面新闻 / 新浪财经 / 汇通财经 / 金融界 / 中证指数 / 每日经济新闻 · 15:00 收市数据</p>
+  <p>口径说明：指数采用搜狐证券、汇通财经及财联社数据（上证+0.59%报3583.57点、沪深300+0.98%报3950.52点、深成指+0.06%报10324.18点、创业板指-0.19%报2195.34点、科创50+0.11%、北证50-1.47%；科创50、北证50点位按前收与涨跌幅推算为1217.96点、758.79点）；成交1.25万亿元、放量856-860亿元为财联社/新浪口径（界面新闻口径为12502.06亿元）；上涨1365只/下跌4131只、涨停49只/跌停63只为界面新闻口径（财联社口径为超4100只下跌）。</p>
+  <p style="margin-top:6px;"><b>免责声明：</b>本报告基于公开市场数据整理，仅供学习交流，不构成任何投资建议。</p>
+</footer>
+
+</div>
+</body>
+</html>
